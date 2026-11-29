@@ -495,6 +495,48 @@
     "preview": "https://fdt-themes.github.io/DiscordDarkNeon/DarkNeon.png",
     "license": "ISC",
     "notes": "Maintained by FDT (github.com/fdt-themes/DiscordDarkNeon) with Bates' permission."
+  },
+  {
+    "id": "miku-nakano",
+    "name": "Miku Nakano",
+    "author": "Request",
+    "authorLink": "https://vsthemes.org/user/Request/",
+    "license": "",
+    "description": "",
+    "file": "themes/miku/miku.theme.css",
+    "preview": "themes/miku/preview.jpg",
+    "status": "fixed",
+    "fixedOn": "2026-11-30",
+    "fixedBy": "Computrix230",
+    "notes": ""
+  },
+  {
+    "id": "nino-nakano",
+    "name": "Nino Nakano",
+    "author": "Request",
+    "authorLink": "https://vsthemes.org/user/Request/",
+    "license": "",
+    "description": "",
+    "file": "themes/nino/nino.theme.css",
+    "preview": "themes/nino/preview.jpg",
+    "status": "fixed",
+    "fixedOn": "2026-11-30",
+    "fixedBy": "Computrix230",
+    "notes": ""
+  },
+  {
+    "id": "ai",
+    "name": "AI",
+    "author": "whynothacked",
+    "authorLink": "https://vsthemes.org/user/whynothacked/",
+    "license": "",
+    "description": "",
+    "file": "themes/ai/ai.theme.css",
+    "preview": "themes/ai/preview.jpg",
+    "status": "fixed",
+    "fixedOn": "2026-11-30",
+    "fixedBy": "Computrix230",
+    "notes": ""
   }
 
 ]
