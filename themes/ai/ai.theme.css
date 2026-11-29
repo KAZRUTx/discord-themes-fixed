@@ -1,0 +1,68 @@
+/**
+ * @name Ai Hayasaka Love
+ * @author whynothacked
+ * @version auto updates
+ * @description Theme was created in generator https://vsthemes.org/generator/
+ * @source https://vsthemes.org/en/skins/discord/51728-ai-hayasaka-love.html
+ * @authorLink https://vsthemes.org/user/whynothacked/
+ * @authorId 23950
+*/
+/*
+ * Fixed for the 2026 Discord UI by Computrix230
+ * Part of the Fixed Discord Themes (FDT) project
+ *   More themes: https://KAZRUTx.github.io/discord-themes-fixed/
+ *   Source:      https://github.com/KAZRUTx/discord-themes-fixed
+ *
+ * Original theme by ShadowDevilsAvenged: https://vsthemes.org/user/whynothacked/
+ * Unofficial update. Report problems with this fix to our repo, not the original author.
+ */
+@import url("https://kazrutx.github.io/discord-themes-fixed/lib/vsthemes/basicbackground.css");
+:root {
+    --transparencycolor: 0,1,1;
+    --transparencyalpha: 0.2;
+    --messagetransparency: 0.5;
+    --guildchanneltransparency: 0.2;
+    --memberlistransparency: 0;
+    --accentcolor: 182,104,129;
+    --background: url("https://vsthemes.org/uploads/posts/2022-05/1652602390_preview1.webp");
+    --backdrop: rgba(0,0,0,0.2);
+    --backgroundblur: 0px;
+    --popoutblur: 0px;
+    --backdropblur: 0px;
+    --version1_0_5:none;
+    --backgroundsize: cover;
+    --popoutsize: cover;
+    --backdropsize: cover;
+}
+.tabBody_zrUwGA{
+    background: transparent;
+    background-color: transparent;
+}
+.stackedBars_2x8-Qn{
+    background: transparent;
+    background-color: transparent;
+}
+.chatGradient_8AE1Qq, .chatGradientBase_8AE1Qq{
+    background: transparent;
+    background-color: transparent;
+}
+.container_FrbQJp {
+    background: rgba(0, 0, 0, .25);
+}
+.container_BkGrJJ{
+    background: transparent;
+    background-color: transparent;
+    
+}
+.sidebar_pog62O.theme-dark.theme-darker.images-dark::after{
+    background: transparent;
+    background-color: transparent;
+}
+.container_SOY5H6.mainCard_BkGrJJ{
+    background: transparent;
+    background-color: transparent;
+}
+.itemCard_-7KzVR.wrapper_o3hXTo.outer_ERB-Vv.interactive_ERB-Vv.noBackground_ERB-Vv{
+    background:transparent;
+    background-color:transparent;
+}
