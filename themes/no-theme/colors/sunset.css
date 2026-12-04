@@ -1,0 +1,28 @@
+ /* ----- hallows ----- */
+ :root {
+    --projectCabBackground: rgba(15, 17, 28, 1);
+    --projectCabBackground2: rgba(6, 8, 13, 1);
+    --projectCabTextBackground: rgb(0, 0, 0);
+    --projectCabFauxTitleBar: rgba(6, 8, 13, 1);
+    --projectCabTitleBar: rgba(11, 13, 20, 1);
+    --projectCabHover: var(--accent-focused);
+  }
+  
+  /* colors */
+  
+  .theme-dark {
+    --accent: rgba(237, 115, 46, 1);
+    --accent-hover: rgb(237, 115, 46, 0.977);
+    --accent-selected: rgba(237, 115, 46, 0.216);
+    --accent-focused: rgb(237, 115, 46, 0.200);
+    --borders: rgba(237, 115, 46, 1) 2px dotted;
+  }
+  
+  
+  .theme-dark .username_2i8Bfm, .theme-dark .messageContent_2i8Bfm, .header_w6h4R2, .marginBottom20_cWXVcV, .username_d272d6 {
+    color: rgb(255, 255, 255);
+  }
+  
+  .circleIconButton_g8YUxD, .childWrapper_a6ce15, .button_9U6LUN.buttonColor_9U6LUN, .button_9U6LUN .buttonColor_9U6LUN, .root_rTsZa_ {
+    background-color: black;
+  }

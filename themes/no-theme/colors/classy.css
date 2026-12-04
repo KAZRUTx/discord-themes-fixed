@@ -1,0 +1,31 @@
+/* ----- classy ------ */
+
+:root {
+  --projectCabBackground: rgb(255, 255, 255);
+  --projectCabBackground2: rgb(0, 0, 0);
+  --projectCabBackground3: rgb(0, 0, 0);
+  --projectCabTextBackground: rgb(0, 0, 0);
+  --projectCabGuilds: rgb(27, 26, 31);
+  --projectCabFauxTitleBar: rgb(0, 0, 0);
+  --projectCabTitleBar: rgb(0, 0, 0);
+  --projectCabHover: var(--accent-focused);
+}
+
+/* colors */
+
+:root {
+  --accent: rgb(124, 124, 124);
+  --accent-hover: rgb(124, 124, 124, 0.977);
+  --accent-selected: rgba(124, 124, 124, 0.216);
+  --accent-focused: rgb(124, 124, 124, 0.200);
+  --accent-titles: rgba(198, 168, 55, 1);
+  --borders: rgb(255, 255, 255)  2px dotted;
+}
+
+.theme-dark .username_2i8Bfm, .theme-dark .messageContent_2i8Bfm, .header_w6h4R2, .marginBottom20_cWXVcV, .username_d272d6, .typing_U9Tvvz, .username_jPuNMC, .text_CXmngM, .title_lBh9qJ, .header_GNEh_C, .textContent_o3hXTo, .subtext_jPuNMC, .cozy_2i8Bfm .messageContent_2i8Bfm, .username_2i8Bfm,.username_jPuNMC, .header_GNEh_C, .title_lBh9qJ, .text_CXmngM {
+       color: black;
+}
+
+.circleIconButton_g8YUxD, .childWrapper_a6ce15, .button_9U6LUN.buttonColor_9U6LUN, .button_9U6LUN .buttonColor_9U6LUN, .root_rTsZa_, .circleIconButton_g8YUxD, .ring_c9fddf,.section_o3hXTo:only-child {
+  background-color: black;
+}

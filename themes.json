@@ -630,6 +630,20 @@
     "preview": "themes/rikka-exe/preview.jpg",
     "notes": "",
     "license": ""
+  },
+   {
+    "id": "no-theme",
+    "name": "No Theme",
+    "author": "SlippingGittys-Discord-Themes",
+    "authorLink": "https://github.com/SlippingGittys-Discord-Themes",
+    "description": "A Discord theme inspired by... nothing at all",
+    "status": "fixed",
+    "fixedOn": "2026-12-05",
+    "fixedBy": "Computrix230",
+    "file": "themes/no-theme/notheme.theme.css",
+    "preview": "themes/no-theme/preview.jpg",
+    "notes": "",
+    "license": "MIT"
   }
 
 ]

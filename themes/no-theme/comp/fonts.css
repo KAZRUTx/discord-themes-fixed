@@ -1,0 +1,86 @@
+@font-face {
+       font-family: "Nintendo DS BIOS Regular";
+       src: url("https://db.onlinewebfonts.com/t/1888b71aa651100801cb2e473433f5ec.eot");
+       src: url("https://db.onlinewebfonts.com/t/1888b71aa651100801cb2e473433f5ec.eot?#iefix")format("embedded-opentype"),
+              url("https://db.onlinewebfonts.com/t/1888b71aa651100801cb2e473433f5ec.woff2")format("woff2"),
+              url("https://db.onlinewebfonts.com/t/1888b71aa651100801cb2e473433f5ec.woff")format("woff"),
+              url("https://db.onlinewebfonts.com/t/1888b71aa651100801cb2e473433f5ec.ttf")format("truetype"),
+              url("https://db.onlinewebfonts.com/t/1888b71aa651100801cb2e473433f5ec.svg#Nintendo DS BIOS Regular")format("svg");
+}
+
+* {
+       --font-primary: Nintendo DS BIOS Regular;
+       --font-display: Nintendo DS BIOS Regular;
+       --font-headline: Nintendo DS BIOS Regular;
+}
+
+.messageContent_2i8Bfm {
+       font-size: 20px;
+}
+
+.compact_2i8Bfm .headerText_2i8Bfm,
+.cozy_2i8Bfm .headerText_2i8Bfm,
+.roleDot_2i8Bfm,
+.username_2i8Bfm,
+.container_ybUK7Z,
+.container_ybUK7Z *,
+.name_TBNqol,
+.headerText_Bce46W,
+.searchBar_u88IQl .searchBarComponent__35e86,
+.fontSize16Padding__74017,
+.numberBadge__40d6f,
+.labelContainer_M3qk4j,
+.side_6zZYhF .item_6zZYhF,
+.description_ac78AK,
+.labelDescriptor_ac78AK,
+.h5_b717a1,
+.label_csPsk2,
+.legend_b717a1,
+.app_QbT-Jy button,
+.title_d1da5f,
+.name_TNyK-N,
+.base_U9Tvvz .text_U9Tvvz,
+.overflow__WDjet,
+.name_XH4OpX,
+.repliedTextPreview_2i8Bfm.clickable_2i8Bfm,
+.executedCommand_2i8Bfm .applicationName_d60e66,
+.executedCommand_2i8Bfm .commandName_2i8Bfm,
+.executedCommand_2i8Bfm .username_2i8Bfm,
+.repliedMessage_2i8Bfm .roleDot_2i8Bfm,
+.repliedMessage_2i8Bfm .username_2i8Bfm,
+.threadMessageAccessory_2i8Bfm .username_2i8Bfm,
+.cozy_2i8Bfm .timestamp_2i8Bfm,
+.embedAuthor_XyW1ZT,
+.embedDescription_XyW1ZT,
+.embedFields_XyW1ZT,
+.embedFooter_XyW1ZT,
+.embedMedia_XyW1ZT,
+.embedProvider_XyW1ZT,
+.embedTitle-2n1pE,
+.overlayBackground_c69a7b * {
+       font-size: 20px;
+}
+
+.container-q97qHp {
+       font-size: 15px;
+}
+
+
+/* Monospace Font */
+
+@font-face {
+       font-family: 'monogram';
+       src: url("https://menez.io/css/font/monogram_extended.ttf") format('truetype');
+}
+
+code,
+.codeBlockText_nsjAhz,
+.codeLine_nsjAhz,
+.markup_ku1OHH code.inline,
+.after_inlineCode_nsjAhz,
+.before_inlineCode_nsjAhz,
+.inlineCode_nsjAhz,
+.markup_ku1OHH code {
+       font-family: "monogram", monospace;
+       font-size: 20px;
+}

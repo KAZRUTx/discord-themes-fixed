@@ -1,0 +1,255 @@
+/* SVGS */
+.icon_ybUK7Z {
+  color: var(--accent) !important;
+}
+
+/* Square Off */ 
+* {
+  border-radius: 0 !important;
+}
+
+.scrollerBase_JFqgFB::-webkit-scrollbar-thumb,
+.scrollerBase_JFqgFB::-webkit-scrollbar-track,
+.webkit__8d35a::-webkit-scrollbar-thumb {
+  border-radius: 0;
+}
+
+.activitySectionAssets_o3hXTo .largeImageMask_o3hXTo,
+.assetWrapperMasked_1399Om,
+.assetsLargeMaskStreamPreview_ZbIvmP,
+.assetsLargeMaskUserPopout_c1d9fd,
+.assetsLargeMaskUserPopoutV2_c1d9fd,
+.assetsLargeMaskVoiceChannel_ZbIvmP,
+.inspectedIndicator_5z8c5P,
+.loadingIndicator_1399Om,
+.mask-2Me5HY rect,
+foreignObject[mask*="url(#"] {
+  mask: none;
+  -webkit-mask: none;
+}
+
+/* The faux title bar itself */
+.typeMacOS_gnMEnp {
+  position: relative;
+  width: 100%;
+  height: 35px;
+}
+
+.theme-dark .typeMacOS_gnMEnp {
+  background: var(--projectCabFauxTitleBar);
+}
+
+.platform-osx .wrapper_5dqHTG {
+  margin: 0;
+  padding: 0;
+}
+
+/* Title Bar */
+.theme-dark .themed_ybUK7Z {
+  background-color: var(--projectCabTitleBar);
+  border-bottom: var(--borders);
+}
+
+.theme-dark .children_ybUK7Z:after {
+  display: none;
+}
+
+/* Chat Text Box Entering Area */
+.scrollableContainer_2x8-Qn {
+  border: var(--borders);
+  padding-bottom: 2px;
+}
+
+.theme-dark .form_z_gUBg:before {
+  display: none;
+}
+
+.theme-dark .autocomplete_CAMiwx {
+  background-color: var(--projectCabBackground2);
+  border: var(--borders);
+}
+
+/* Sidebar */
+.scroller_Bce46W,
+.container_g6VwXp,
+.scroller_ysO7Gy,
+.container_9U6LUN,
+.container_g6VwXp {
+  border-right: var(--borders);
+}
+
+.chatContent_z_gUBg {
+  min-height: 0;
+  overflow: hidden;
+}
+
+/* Scroll Bar */
+.auto_JFqgFB::-webkit-scrollbar {
+  display: none;
+}
+
+/* Buttons */
+.wrapper_Z0MHyc {
+  background: black;
+}
+
+/* New Messages Bar*/
+.newMessagesBar_j9Vvzj {
+       margin-top: 3px;
+       border: var(--borders);
+       background-color: var(--projectCabBackground);
+}
+
+/* Channel */
+.modeSelected_TNyK-N .link_TNyK-N,
+.modeSelected_TNyK-N:hover .link_TNyK-N,
+.interactiveSelected_zln_tS {
+  border: var(--borders);
+}
+
+.membersWrap_86es0b {
+  border: var(--borders);
+  margin: 10px;
+}
+
+.container_86es0b,
+.membersWrap_86es0b {
+  background-color: var(--projectCabBackground);
+}
+
+/* Quick User Settings */
+.button_Y-8oZW {
+  color: var(--accent);
+}
+
+/* Call DMs */
+.root_rTsZa_ {
+  background-color: var(--projectCabBackground);
+}
+
+/* Context Menu */
+.scroller_M3qk4j {
+  background-color: var(--projectCabBackground2);
+  border: var(--borders);
+}
+
+/* Pins */
+.messagesPopoutWrap_6bgemo, .messageGroupWrapper_6bgemo .messageGroupCozy_6bgemo {
+  background-color: var(--projectCabBackground2);
+  border: var(--borders);
+}
+
+.footer_6bgemo,
+.header_6bgemo {
+  background-color: var(--projectCabBackground2);
+}
+
+/* Inbox */
+.channelHeader__35a7e,
+.messageContainer__95796 {
+  background-color: var(--projectCabBackground2);
+}
+
+/* Emojis */
+.contentWrapper_58b0l2 {
+  background-color: var(--projectCabBackground2);
+  border: var(--borders);
+}
+
+.header_6c9R7U,
+.inspector_1bDrGE,
+.unicodeShortcut_ufks4w,
+.emojiPickerHasTabWrapper_-sZhZn .categoryList_-sZhZn,
+.categoryItemDefaultCategorySelected_ufks4w,
+.categoryItemDefaultCategorySelected_ufks4w:hover {
+  background-color: var(--projectCabBackground2);
+}
+
+/* TROPICAL - CHECKBOXES - SLATE THEME - https://github.com/DiscordStyles/Slate/blob/master/LICENSE.md */
+/* epic */
+#app-mount .container__3f21e,
+.input__3f21e,
+#app-mount .container__3f21e,
+.input__3f21e,
+#app-mount .checkboxWrapper-2fDzaA .input-2XRLou,
+#app-mount .checkboxWrapper-2fDzaA .input-3xr72x {
+    margin: 0;
+    opacity: 1;
+    height: 14px !important;
+    width: 14px !important;
+    position: relative;
+    cursor: var(--cursor);
+    -webkit-appearance: checkbox;
+    appearance: checkbox;
+    box-shadow: inset -1px -1px #fff, inset 1px 1px rgb(255, 255, 255), inset -2px -2px #ffffff, inset 2px 2px #ffffff;
+}
+
+#app-mount .container__3f21e,
+#app-mount .checkboxWrapper-2fDzaA {
+    width: auto;
+    border-radius: 0;
+    background: transparent !important;
+    display: flex;
+    align-items: center;
+    box-shadow: none;
+    -webkit-box-shadow: none;
+    cursor: var(--cursor);
+}
+
+input[type="checkbox"] {
+    accent-color: rgb(0, 0, 0);
+}
+
+#app-mount .container__3f21e .slider__3f21e,
+#app-mount .checkboxWrapper-2fDzaA .slider__3f21e {
+    display: none;
+}
+
+.theme-dark .checkbox-f1HnKB {
+    display: none;
+}
+
+/* Popouts */
+.popoutContainer_j9Vvzj,
+.popoutContent_Gl3WZ2,
+.messages__1ccd1,
+.container__2692d,
+.container__23c08 {
+       border: var(--borders);
+       background-color: var(--projectCabBackground2);
+}
+
+.guildSection_Gl3WZ2,
+.container__0f711 {
+       background-color: var(--projectCabBackground2);
+}
+
+/* Activity Now */
+.itemCard_-7KzVR {
+       border: var(--borders);
+}
+
+/* User Popouts */
+.userPanelOverlayBackground_a2b6ae,
+.scroller__2692d {
+       border: var(--borders);
+}
+
+.scroller__2692d {
+       background-color: var(--projectCabBackground2);
+}
+
+/* Jump to Present Bar */
+.jumpToPresentBar_j9Vvzj {
+       border: var(--borders);
+       background-color: var(--projectCabBackground2);
+}
+
+/* Code */
+.grid_XyW1ZT,
+.markup_ku1OHH code,
+.fileWrapper_-9z-XO,
+.theme-dark .wrapperAudio_f316dd,
+.markup_ku1OHH code.inline {
+       border: var(--borders);
+}
