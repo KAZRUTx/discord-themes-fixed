@@ -35,7 +35,7 @@
     font-weight: normal;
 }
 .bg_Fd0FEH {
-    background: url('https://kazrutx.github.io/discord-themes-fixed/themes/balatrocord.jpg') center/cover;
+    background: url('https://kazrutx.github.io/discord-themes-fixed/themes/balatrocord/balatrocord.jpg') center/cover;
 }
 
 /** bodge number 1: secure contain protect
@@ -318,7 +318,7 @@ li.messageListItem_SY_P2T[id$="6"] .contents_2i8Bfm .messageContent_2i8Bfm {
 
     /* Balatro Icon */
     .tree_5dqHTG .wrapper_JJ-hgR[data-list-item-id=guildsnav___home]>.childWrapper_JJ-hgR {
-        background-image: url('https://kazrutx.github.io/discord-themes-fixed/themes/jimbo.webp');
+        background-image: url('https://kazrutx.github.io/discord-themes-fixed/themes/balatrocord/jimbo.webp');
         background-color: transparent !important;
         background-position: center;
         background-repeat: no-repeat;
