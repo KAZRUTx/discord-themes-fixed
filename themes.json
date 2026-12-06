@@ -656,8 +656,22 @@
      "status": "fixed",
      "fixedOn": "2026-12-06",
      "fixedBy": "Computrix230",
-     "file": "themes/winter-hatsune-miku/winter-hatsune-miku.theme.css",
+     "file": "themes/winter-hatsune-miku/Winter-Hatsune-Miku.theme.css",
      "preview": "themes/winter-hatsune-miku/preview.jpg",
+     "notes": "",
+     "license": ""
+  },
+    {
+     "id": "balatrocord",
+     "name": "Balatrocord",
+     "author": "krammeth",
+     "authorLink": "https://github.com/krammeth",
+     "description": "",
+     "status": "fixed",
+     "fixedOn": "2026-12-06",
+     "fixedBy": "Computrix230",
+     "file": "themes/balatrocord/balatrocord.theme.css",
+     "preview": "themes/balatrocord/preview.jpg",
      "notes": "",
      "license": ""
   }
