@@ -719,5 +719,33 @@
     "preview": "themes/mobile-v2/preview.jpg",
     "notes": "",
     "license": "Apache-2.0"
+  },
+  {
+     "id": "rose-pine",
+     "name": "Rose Pine",
+     "author": "mvllow",
+     "authorLink": "https://github.com/mvllow",
+     "description": "",
+     "status": "fixed",
+     "fixedOn": "2026-12-12",
+     "fixedBy": "Computrix230",
+     "file": "themes/rose-pine/rose-pine.theme.css",
+     "preview": "themes/rose-pine/preview.jpg",
+     "notes": "",
+     "license": "MIT"
+  },
+  {
+      "id": "56cord",
+     "name": "56cord",
+     "author": "Blade0",
+     "authorLink": "https://github.com/Blade04208",
+     "description": "",
+     "status": "fixed",
+     "fixedOn": "2026-12-12",
+     "fixedBy": "Computrix230",
+     "file": "themes/56cord/56cord.theme.css",
+     "preview": "themes/56cord/preview.jpg",
+     "notes": "",
+     "license": "MIT"
   }
 ]

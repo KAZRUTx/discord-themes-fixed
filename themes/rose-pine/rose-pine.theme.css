@@ -1,0 +1,2077 @@
+/**
+* @name Rosé Pine
+* @author Ardo
+* @version 4.5.0
+* @description All natural pine, faux fur and a bit of soho vibes for the classy minimalist.
+* @source https://github.com/rose-pine/discord
+* @updateUrl https://github.com/rose-pine/discord/blob/rose-pine.theme.css
+*/
+ /*
+ * Fixed for the 2026 Discord UI by Computrix230
+ * Original theme by mvllow: https://github.com/mvllow
+ * More fixed themes: https://KAZRUTx.github.io/discord-themes-fixed/  or  https://github.com/KAZRUTx/discord-themes-fixed
+ * Unofficial update. Report problems with this fix to me, not the original author.
+ */
+
+/* 
+CONFIGURATION 📝‼️
+*/
+
+:root {
+    /* 1=False ; 0=True */
+    --windows-hover: 1;
+    
+    --base: #191724;
+    --surface: #1f1d2e;
+    --overlay: #26233a;
+    --muted: #6e6a86;
+    --subtle: #908caa;
+    --text: #e0def4;
+    --love: #eb6f92;
+    --gold: #f6c177;
+    --rose: #ebbcba;
+    --pine: #31748f;
+    --foam: #9ccfd8;
+    --iris: #c4a7e7;
+    --highlightLow: #21202e;
+    --highlightMed: #403d52;
+    --highlightHigh: #524f67;
+}
+
+
+/* ---------------------------- Global Styles ---------------------------- */
+
+
+/* Main Background */
+.content_pog62O {
+    background-color: var(--overlay) !important;
+}
+
+/* Custom Logo Icon */
+.wrapper_JJ-hgR[aria-owns="guild-list-unread-dms"] .childWrapper_JJ-hgR svg,
+.wrapper_JJ-hgR[data-list-item-id^="guildsnav___"] .childWrapper_JJ-hgR svg {
+    display: none !important;
+    /* Hide the original SVG */
+}
+
+.wrapper_JJ-hgR[aria-owns="guild-list-unread-dms"] .childWrapper_JJ-hgR,
+.wrapper_JJ-hgR[data-list-item-id^="guildsnav___"] .childWrapper_JJ-hgR {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: transparent !important;
+    background-image: url("https://raw.githubusercontent.com/rose-pine/rose-pine-theme/main/assets/icon.png") !important;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 55px !important;
+    height: 55px !important;
+}
+
+/* Top left custom text */
+.bar_3zSH5d::before {
+    content: "Rosé Pine";
+    position: absolute;
+    top: 10px;
+    left: 16px;
+    color: #ffffff77;
+    font-size: 14px;
+    font-weight: bold;
+    font-family: var(--font-primary);
+    z-index: 9999;
+    pointer-events: none;
+    opacity: 0.9;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+
+}
+
+.base_pog62O,
+.content_pog62O {
+    background-color: var(--overlay);
+}
+
+
+/* ---------------------------- System Bar (Windows) ---------------------------- */
+
+/* Remove Server Name Icon from Top bar */
+.title_3zSH5d {
+    display: none !important;
+}
+
+/* TopBar */
+.bar_3zSH5d {
+    background-color: var(--overlay) !important;
+    border-bottom: 1px solid var(--overlay) !important;
+}
+
+/* Hides the Top Inbox etc buttons */
+.button__85643 {
+    display: none !important;
+}
+
+.winButton_3zSH5d {
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    transition: background-color 0.2s ease-in-out;
+    margin: 0 4px;
+    opacity: var(--windows-hover);
+    cursor: default;
+
+}
+.trailing_3zSH5d {
+    padding-right: 10px !important;
+}
+
+.bar_3zSH5d {
+    padding-right: 12px !important;
+}
+
+.bar_3zSH5d:hover .winButton_3zSH5d {
+    opacity: 1;
+    transition: opacity 0.2s ease-in-out;
+}
+
+.winButtons_3zSH5d.winButtonsWithDivider_3zSH5d::before {
+    display: none !important;
+}
+
+.winButton_3zSH5d svg {
+    display: none;
+}
+
+/* Close */
+.winButton_3zSH5d[aria-label="Close"] {
+    background-color: var(--love);
+}
+
+.winButton_3zSH5d[aria-label="Close"]:hover {
+    background-color: color-mix(in srgb, var(--love), transparent 40%) !important;
+}
+
+/* Minimize */
+.winButton_3zSH5d:nth-child(2) {
+    background-color: var(--gold);
+}
+
+.winButton_3zSH5d:nth-child(2):hover {
+    background-color: color-mix(in srgb, var(--gold), transparent 40%) !important;
+}
+
+/* Maximize */
+.winButton_3zSH5d:nth-child(1) {
+    background-color: var(--iris);
+}
+
+.winButton_3zSH5d:nth-child(1):hover {
+    background-color: color-mix(in srgb, var(--iris), transparent 40%) !important;
+}
+
+.winButton_3zSH5d:hover {
+    opacity: 0.8;
+}
+
+
+
+
+/* ---------------------------- Server List (Left Sidebar) ---------------------------- */
+
+.wrapper_5dqHTG.guilds_pog62O {
+    background-color: var(--overlay) !important;
+}
+.wrapper_5dqHTG.guilds_pog62O {
+    background-color: var(--overlay) !important;
+    margin-left: 12px !important;
+    margin-right: 10px !important;
+}
+
+
+.itemsContainer_ef3116 {
+    background-color: var(--overlay) !important;
+    border-radius: 16px !important;
+    border: 1px solid var(--iris) !important;
+}
+
+/* Main BG */
+.guilds_pog62O {
+    background-color: transparent !important;
+    border-color: var(--iris) !important;
+}
+
+/* The dot and server container */
+.wrapper_hqZPsU .svg_hqZPsU {
+    background-color: transparent !important;
+}
+
+.childWrapper_JJ-hgR {
+    background-color: var(--highlightMed) !important;
+}
+
+.wrapper_JJ-hgR.selected_JJ-hgR .icon_JJ-hgR,
+.wrapper_JJ-hgR:hover .icon_JJ-hgR {
+    background-color: var(--pine) !important;
+}
+
+.wrapper_hqZPsU .lowerBadge_hqZPsU .numberBadge_lMvXrQ {
+    /*Number Badge on Direct Message*/
+    background-color: var(--love) !important;
+}
+
+.listItem_rwEpIL {
+    background-size: cover !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+    background-color: transparent !important;
+}
+
+.pill_e5445c .item__o8_Xq {
+    /*  Server Pill Active/Unread  */
+    background-color: var(--rose) !important;
+}
+
+.unreadMentionsBar_5dqHTG {
+    /* Unread mentions bar */
+    background-color: var(--rose) !important;
+}
+
+.unreadMentionsBar_5dqHTG .text_oJAkDB {
+    color: var(--base) !important;
+}
+
+.guildSeparator_3WHVfy {
+    background-color: var(--overlay) !important;
+    height: 2px !important;
+}
+
+.stack_TWWX0S {
+    /* Server list outter */
+    background-color: transparent !important;
+    border-color: var(--iris) !important;
+}
+
+/* ---------------------------- Channel List ---------------------------- */
+
+.sidebarList_pog62O.sidebarListRounded_pog62O {
+    background-color: var(--surface) !important;
+}
+.sidebarResizeHandle_pog62O {
+    background-color: var(--overlay) !important;
+}
+.scroller_ysO7Gy.thin_tqapBM.scrollerBase_tqapBM.fade_tqapBM {
+    background-color: var(--surface) !important;
+}
+.container_XH4OpX.clickable_f37cb1 {
+    border-top-right-radius: 20px !important;
+}
+.sidebarList_pog62O.sidebarListRounded_pog62O {
+    border: none !important;
+    border-top: none !important;
+    border-right: none !important;
+    border-bottom: none !important;
+    border-left: none !important;
+}
+
+.menu_M3qk4j {
+    /* Right click menu */
+    background-color: var(--overlay) !important;
+}
+
+.sidebarList_pog62O {
+    background-color: transparent !important;
+    border: transparent !important;
+}
+
+.link_TNyK-N .name_TNyK-N,
+/*Channel Name*/
+.link_TNyK-N:hover .name_TNyK-N,
+.containerDefault_Wx6SnQ.selected_Wx6SnQ .name_TNyK-N {
+    color: var(--text) !important;
+}
+
+.icon_TNyK-N {
+    /*Channel Icon - #*/
+    color: var(--subtle) !important;
+}
+
+.icon_TNyK-N:hover,
+.link_TNyK-N:hover .icon_TNyK-N {
+    color: var(--text) !important;
+}
+
+.containerDefault_yOdhm_ .name_yOdhm_ {
+    /* Category name */
+    color: var(--iris) !important;
+}
+
+.containerDefault_yOdhm_:hover .name_yOdhm_ {
+    /* Category name */
+    color: var(--text) !important;
+}
+
+.container_kRH1UI,
+/* Category name */
+.defaultColor_MMUIw6,
+.container_QlL4f-,
+/*User profile at the bottom left*/
+.title_1hp6hz,
+/*Channel title*/
+#message-username-1344916305186390036
+
+/*Username of message*/
+    {
+    color: var(--text) !important;
+}
+.panels_pog62O {
+    background-color: var(--surface) !important;
+    border: 1px solid color-mix(in srgb, var(--iris), transparent 70%) !important;
+    border-radius: 20px !important;
+}
+.sidebar_pog62O:after {
+    background-color: var(--overlay) !important;
+}
+/* New message text */
+.channelInfo_Wx6SnQ {
+    color: var(--foam) !important;
+}
+.container_TP1WMf {
+    background-color: var(--overlay) !important;
+}
+
+/* Make Read Channel Names duller */
+.wrapper_TNyK-N:not(.modeUnreadImportant_TNyK-N) .name_TNyK-N {
+    /* color: var(--muted) !important; */
+    opacity: 0.4 !important;
+}
+
+/* Make selected channel text foam color - more specific selector */
+.containerDefault_Wx6SnQ.selected_Wx6SnQ .name_TNyK-N,
+.wrapper_TNyK-N.modeSelected_TNyK-N .name_TNyK-N {
+    color: var(--iris) !important;
+    opacity: 1 !important;
+}
+
+.folderHeader_RTMSuZ {
+    color: var(--foam) !important;
+}
+/* Server header without banner */
+.container_XH4OpX[data-banner-visible="false"],
+.container_XH4OpX[data-has-banner="false"] {
+    background-color: var(--surface) !important;
+}
+
+/* New message text */
+.channelInfo_Wx6SnQ, .text-xs\/semibold_cf4812 {
+    color: var(--foam) !important;
+}
+
+.progressContainer_BFMMcK {
+    background-color: var(--highlightMed) !important;
+}
+
+/* ---------------------------- Main Chat Area ---------------------------- */
+
+.chatContent_z_gUBg {
+    /* Main Chat area */
+    background-color: var(--surface) !important;
+    border-color: color-mix(in srgb, var(--foam), transparent 70%) !important;
+}
+.chat_z_gUBg {
+    padding-bottom: 10px !important;
+}
+.page_pog62O {
+    border: none !important;
+}
+.formWithLoadedChatInput_z_gUBg:before {
+    background: transparent !important;
+}
+
+.subtitleContainer_z_gUBg {
+    /* Channel title */
+    color: var(--base) !important;
+}
+/* Remove the ugly gradient */
+.chatGradient_8AE1Qq.chatGradientBase_8AE1Qq,
+.chatGradient_8AE1Qq,
+.chatGradientBase_8AE1Qq {
+  display: none !important;
+  content: none !important;
+  background: none !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  mask: none !important;
+  pointer-events: none !important;
+}
+
+&.theme-midnight .content_z_gUBg, &.theme-midnight .subtitleContainer_z_gUBg {
+    border-left: none !important    ;
+}
+
+.container_86es0b {
+    /* Category container */
+    background-color: var(--base) !important;
+}
+
+.membersWrap_86es0b {
+    /* Hidden members in category */
+    background-color: var(--surface) !important;
+    color: var(--surface) !important;
+}
+
+.members_86es0b .thin_JFqgFB .scrollerBase_JFqgFB .fade_JFqgFB .customTheme__99f8c {
+    /* Hidden members in category */
+    color: var(--surface) !important;
+    background-color: var(--surface) !important;
+}
+.container_g7esM5.openOnHover_g7esM5 {
+    background-color: var(--overlay) !important;
+}
+
+/* Bot Tag */
+.botTag_Iy0c7A {
+    background-color: var(--foam) !important;
+    color: var(--highlightLow) !important;
+}
+
+.botTagVerified_feVUtO {
+    color: var(--highlightLow) !important;
+}
+
+.botTagVerified_feVUtO path {
+    fill: var(--base);
+}
+
+
+.messageContent_2i8Bfm {
+    /* Message text */
+    color: var(--text) !important;
+}
+
+.markup_ku1OHH a {
+    color: var(--foam) !important;
+}
+
+.newMessagesBar_j9Vvzj {
+    /* Unread messages bar */
+    background-color: var(--iris) !important;
+}
+
+/* VC background */
+.callContainer_hbKzX7 {
+    background-color: var(--surface) !important;
+
+}
+
+.membersGroup_86es0b.container_kRH1UI {
+    color: var(--iris) !important;
+}
+
+.buttonsInner_SY_P2T {
+    background-color: var(--overlay) !important;
+}
+
+/* Embed BG */
+.gridContainer_XyW1ZT {
+    background-color: var(--overlay) !important;
+}
+
+/* Channel And roles and rules = Main Area */
+.content_z_gUBg.container_xTP3zy {
+    background-color: var(--surface) !important;
+    border-radius: 25px !important;
+}
+
+.prompt_pHGfKY {
+    background-color: var(--overlay) !important;
+}
+
+/* Announcement welcome bottom info bar */
+.wrapper_ST_Y69 {
+    background-color: var(--overlay) !important;
+}
+
+/* New Messages */
+.isUnread_4TfzT5 {
+    border-color: var(--love) !important;
+}
+
+.unreadPill_4TfzT5.endCap_4TfzT5 {
+    background-color: var(--love) !important;
+}
+
+path.unreadPillCapStroke_4TfzT5 {
+    stroke: var(--love) !important;
+    fill: var(--love) !important;
+}
+
+/* Jump to Present */
+.jumpToPresentBar_j9Vvzj.bottomBar_j9Vvzj.barBase_j9Vvzj.barWithAppLauncherButton__0f481 {
+    background-color: var(--overlay) !important;
+}
+
+.button_9OQtot.lookFilled_9OQtot.colorBrand_9OQtot.sm.grow_9OQtot {
+    background-color: var(--foam) !important;
+}
+
+/* New Message Divider */
+.divider_SY_P2T,
+.content_4TfzT5 {
+    background-color: var(--foam) !important;
+}
+
+.content_4TfzT5 {
+    color: var(--base) !important;
+}
+
+/* Update and Thread */
+.list_BkGrJJ.auto_JFqgFB.scrollerBase_JFqgFB {
+    background-color: var(--surface) !important;
+    border-radius: 25px !important;
+}
+.container_FrbQJp {
+    margin-bottom: 10px !important;
+    margin-right: 10px !important;
+}
+
+.container_SOY5H6.mainCard_BkGrJJ {
+    background-color: var(--overlay) !important;
+    border-radius: 25px !important;
+}
+
+.mainCard_BkGrJJ.header_BkGrJJ {
+    background-color: var(--surface) !important;
+    border-radius: 25px !important;
+}
+
+.container_owUmX8.collapsed_owUmX8 {
+    background-color: var(--overlay) !important;
+    border-radius: 25px !important;
+}
+
+.container_HeWz1C {
+    background-color: var(--overlay) !important;
+}
+
+.container_ybUK7Z {
+    background-color: var(--surface) !important;
+}
+
+/* More specific rule for close buttons */
+.iconWrapper_ybUK7Z.clickable_ybUK7Z[aria-label="Close"] {
+    color: var(--love) !important;
+}
+
+.iconWrapper_ybUK7Z.clickable_ybUK7Z[aria-label="Close"] svg {
+    color: var(--love) !important;
+}
+
+.iconWrapper_ybUK7Z.clickable_ybUK7Z[aria-label="Close"] path {
+    fill: var(--love) !important;
+}
+
+/* Code Blocks */
+.codeContainer_ku1OHH {
+    background-color: var(--overlay) !important;
+    border-radius: var(--radius-md);
+}
+
+/* File */
+.file_-9z-XO {
+    background-color: var(--overlay) !important;
+}
+
+/* Large text  */
+.textContainer_BOOBu- {
+    background-color: var(--highlightMed) !important;
+    border: none !important;
+}
+
+.footer_BOOBu- {
+    background-color: var(--overlay) !important;
+    border: none !important;
+}
+
+.scrollbarGhostHairline_s8JExU {
+    background-color: var(--highlightMed) !important;
+}
+
+.toggleExpandSection__4d95d,
+.openFullPreviewSection_BOOBu- {
+    color: var(--gold) !important;
+}
+
+.codeIcon__4d95d {
+    color: var(--foam) !important;
+}
+
+.downloadButton__4d95d {
+    color: var(--love) !important;
+}
+
+/* Jump to Present */
+.button_9OQtot.lookFilled_9OQtot.colorBrand_9OQtot.sizeSmall_9OQtot.grow_9OQtot {
+    background-color: var(--love) !important;
+}
+
+
+
+/* Polls */
+.container_HOJNvw {
+    background-color: var(--highlightMed) !important;
+}
+
+.buttonPresentation__0be77.button_9OQtot.lookFilled_9OQtot.colorBrand_9OQtot.sizeSmall_9OQtot.grow_9OQtot {
+    background-color: var(--gold) !important;
+    color: var(--base) !important;
+}
+
+.buttonPresentation__0be77.secondaryButtonPresentation__0be77.button_9OQtot.lookFilled_9OQtot.sizeSmall_9OQtot.grow_9OQtot {
+    background-color: var(--love) !important;
+}
+.container_D5ZFqQ.embed_D5ZFqQ {
+    background-color: var(--surface) !important;
+}
+
+/* Voice chat */
+.root_rTsZa_ {
+    background: var(--base)
+}
+
+
+
+/* -------------Message Area TopBar - Channel Name -----------*/
+.title_z_gUBg {
+    background-color: var(--surface) !important;
+    /* add roundness */
+    border-radius: 15px !important;
+}
+
+.searchBar_i16Ad0 {
+    border-color: transparent !important;
+}
+
+.icon_i16Ad0 {
+    padding-right: 10px;
+}
+
+/* Centering Title */
+.children_ybUK7Z {
+    display: flex;
+    justify-content: center;
+    /* Centers horizontally */
+    align-items: center;
+    /* Centers vertically */
+}
+
+/* Removing Channel Descp from topbar */
+.dot_ybUK7Z,
+.topic_pVbL3l {
+    display: none !important;
+}
+
+/* Pins popup */
+.messageGroupWrapper_6bgemo {
+    background-color: var(--overlay) !important;
+}
+
+.messagesPopout_6bgemo.thin_tqapBM.scrollerBase_tqapBM,
+.header_6bgemo,
+.footer_6bgemo {
+    background-color: var(--overlay) !important;
+}
+.messageGroupWrapper_6bgemo {
+    background-color: var(--surface);
+}
+
+.header_6bgemo,
+.messagesPopoutWrap_6bgemo {
+    background-color: var(--surface) !important;
+}
+
+/* Threads */
+.container_0FCMV2,
+.list_6_wQXw,
+.header_c0tu5x {
+    background-color: var(--overlay) !important;
+}
+
+.subtitleContainer_z_gUBg {
+    background-color: transparent !important;
+    border: transparent !important;
+}
+
+.iconWrapper_Wp3SYH,
+.container_g2fiji {
+    background-color: var(--overlay) !important;
+}
+.container_yRVHqK {
+    background-color: var(--surface) !important;
+}
+.container_a45028 {
+    background-color: transparent !important;
+}
+.button_F7qvhY.sm_F7qvhY.primary_F7qvhY.hasText_F7qvhY {
+    background-color: var(--foam) !important;
+    color: var(--base) !important;
+}
+.closeIcon_c0tu5x {
+    color: var(--love) !important;
+}
+.cta_g2fiji {
+    color: var(--gold) !important;
+}
+
+
+
+/* Search Results */
+.searchHeader_DAJqRF,
+.scroller_QHVbp3 {
+    background-color: var(--surface) !important;
+    border-color: var(--iris) !important;
+}
+
+.container_N3Anbl {
+    border-color: var(--iris) !important;
+}
+
+.searchResult_N3Anbl {
+    background-color: var(--overlay) !important;
+}
+
+.item_6zZYhF.selected_6zZYhF {
+    background-color: var(--base) !important;
+}
+
+.children_ybUK7Z::after {
+    display: none !important;
+}
+
+/* Channels and Rules and Roles */
+.header_xTP3zy.container_ybUK7Z.themed_ybUK7Z {
+    background-color: var(--surface) !important;
+    border-radius: 25px !important;
+}
+
+.returnButton__0b563.button_9OQtot.lookOutlined_9OQtot.colorPrimary_9OQtot.sizeSmall_9OQtot.grow_9OQtot {
+    border-color: transparent !important;
+}
+
+.returnButton__0b563.button_9OQtot.lookOutlined_9OQtot.colorPrimary_9OQtot.sizeSmall_9OQtot.grow_9OQtot:hover {
+    background-color: var(--iris) !important;
+}
+
+
+/* ---------------------------- User Area (Bottom Left) ---------------------------- */
+
+/* Main Color */
+.panels_pog62O {
+    background-color: var(--surface) !important;
+}
+
+.avatar_g6VwXp {
+    /* User avatar */
+    background-color: var(--overlay) !important;
+    /* In case of no avatar image */
+}
+
+.nameTag_g6VwXp .title_1hp6hz {
+    /* User name */
+    color: var(--text) !important;
+}
+
+.container__8ac07 {
+    /* User Status */
+    color: var(--rose) !important;
+}
+
+.nameTag_g6VwXp .subtext_yc3axZ {
+    /* User online Status */
+    color: var(--muted) !important;
+}
+
+/*Status Icon*/
+rect[mask="url(#svg-mask-status-idle)"] {
+    fill: var(--gold) !important;
+    /* example - could be online/offline */
+}
+
+.buttons_g6VwXp .button_Y-8oZW {
+    /* Mute/Deafen/Settings buttons */
+    color: var(--iris) !important;
+}
+
+.rtcConnectionStatusConnected_4LJE6I {
+    /* Voice Connected */
+    color: var(--foam) !important;
+}
+
+.ping_4LJE6I path {
+    /* Voice Ping */
+    fill: var(--foam) !important;
+}
+
+.flex_hkRWAH.horizontal_hkRWAH.justifyStart_HjOfxu.alignStretch_HjOfxu.noWrap_HjOfxu.voiceButtonsContainer_9U6LUN,
+.flex_hkRWAH.horizontal_hkRWAH.justifyStart_HjOfxu.alignCenter_HjOfxu.noWrap_HjOfxu.connection_9U6LUN {
+    background-color: var(--surface) !important;
+}
+
+.button_9U6LUN {
+    background-color: var(--overlay) !important;
+}
+
+
+/* Screen Share */
+.panel_8eCwJY.activityPanel_pog62O {
+    background-color: var(--surface) !important;
+}
+
+.panelButtonContainer_IZv9tE {
+    color: var(--overlay) !important;
+}
+
+button[aria-label="Disconnect"] .lottieIcon_69Onuk svg path {
+    fill: var(--love) !important;
+}
+
+button[aria-label="Noise Suppression powered by Krisp"] .lottieIcon_69Onuk svg path {
+    fill: var(--subtle) !important;
+}
+
+button[aria-label="Mute"] .lottieIcon_69Onuk svg path {
+    fill: var(--iris) !important;
+}
+
+button[aria-label="Deafen"] .lottieIcon_69Onuk svg path {
+    fill: var(--iris) !important;
+}
+
+button[aria-label="User Settings"] .lottieIcon_69Onuk svg path {
+    fill: var(--iris) !important;
+}
+
+
+/* User Popout Card */
+
+.body_nitlyF {
+    background-color: var(--overlay) !important;
+}
+
+.header_NOlkhE {
+    background-color: var(--overlay) !important;
+}
+
+.inner_P1YEjQ {
+    background-color: var(--overlay) !important;
+}
+
+.outer_rmCN9_.user-profile-popout::before,
+.outer_rmCN9_.user-profile-popout::after {
+    display: none;
+}
+
+.inner_rmCN9_ {
+    /* Status bubble */
+    background-color: var(--iris) !important;
+}
+
+.defaultColor_MMUIw6.statusText_rmCN9_ {
+    color: var(--overlay) !important;
+    font-weight: 700;
+}
+
+.outer_P1YEjQ {
+    background-color: color-mix(in srgb, var(--foam), transparent 30%) !important;
+}
+
+.panel_8eCwJY.activityPanel_pog62O {
+    background-color: var(--surface) !important;
+    border-radius: 20px !important;
+}
+
+
+/* ---------------------------- Text Input ---------------------------- */
+
+.textArea_2x8-Qn {
+    margin-left: -20px;
+}
+
+.channelTextArea_z_gUBg {
+    background-color: var(--overlay) !important;
+    border-color: var(--iris) !important;
+    border-radius: 25px !important;
+}
+
+/* .scrollableContainer_2x8-Qn {
+    background-color: var(--overlay) !important;
+} */
+
+.inner_2x8-Qn {
+    background-color: transparent !important;
+    border: none !important;
+}
+
+
+/* Add File */
+.channelAttachmentArea_iH8bsl.scrollbarGhost_s8JExU.scrollbar_s8JExU {
+    background-color: transparent !important;
+}
+
+.uploadContainer_JyxBSo,
+.upload_JyxBSo {
+    background-color: var(--highlightMed) !important;
+
+}
+
+.wrapper_Z0MHyc {
+    background-color: var(--surface) !important;
+}
+
+.button_Z0MHyc.dangerous_Z0MHyc {
+    color: var(--love) !important;
+}
+
+/* Replying */
+.stackedBars_2x8-Qn {
+    background-color: transparent !important;
+}
+
+
+/* Attach Button */
+.attachButton_7TM4SO.attachButton_2x8-Qn.button_9OQtot.lookBlank_9OQtot.colorBrand_9OQtot.grow_9OQtot {
+    background-color: transparent !important;
+}
+
+.contents_9OQtot.attachButtonInner_7TM4SO {
+    color: var(--love) !important;
+}
+
+.contents_9OQtot.attachButtonInner_7TM4SO:hover {
+    color: color-mix(in srgb, var(--love), transparent 70%) !important;
+}
+
+
+.placeholder_SHcSVi,
+/* Placeholder text */
+.slateTextArea_q99V_- {
+    /* Actual text input */
+    padding-left: 20px !important;
+}
+
+/* POPUPS */
+
+/* Emoji */
+.emoji-picker-tab-panel,
+.header_WSRqCO,
+.header_rfDq2B,
+.content_rfDq2B,
+.contentWrapper_58b0l2,
+.emojiPicker_-sZhZn,
+.header_-sZhZn,
+.bodyWrapper_-sZhZn,
+.inspector_1bDrGE,
+.wrapper_6AvvhR,
+.wrapper_kSdzCr {
+    background-color: var(--overlay) !important;
+}
+
+.stickersNavItem_58b0l2 {
+    color: var(--iris) !important;
+}
+
+/* Apps and Commands */
+.container_OfZRPz {
+    background-color: var(--overlay) !important;
+}
+
+.appDetailsContainer_LekV6N {
+    background-color: var(--surface) !important;
+}
+
+
+
+.closeButton_Jldl6o {
+    color: var(--love) !important;
+}
+
+/* ---------------------------- Buttons ---------------------------------*/
+.button_9OQtot.lookBlank_9OQtot {
+    /*  Blank-look buttons (e.g., in user area) */
+    color: var(--subtle) !important;
+}
+
+.button_9OQtot.lookBlank_9OQtot:hover {
+    color: var(--text) !important;
+    background-color: var(--highlightLow) !important;
+}
+
+
+/* ---------------------------- Scrollbars ---------------------------- */
+
+.scrollerBase_tqapBM::-webkit-scrollbar-thumb {
+    /* General scrollbar thumb */
+    background-color: var(--overlay) !important;
+    border: 4px solid transparent !important;
+}
+
+.scrollerBase_tqapBM::-webkit-scrollbar-track-piece {
+    /* Scrollbar track */
+    background-color: transparent !important;
+    border: 4px solid transparent !important;
+}
+
+.scrollerBase_tqapBM::-webkit-scrollbar-corner {
+    background-color: transparent !important;
+}
+
+.scrollerBase_tqapBM:hover::-webkit-scrollbar-thumb {
+    background-color: var(--highlightMed) !important;
+}
+
+/* ---------------------------- Unread Indicators ---------------------------- */
+
+.unread_TNyK-N {
+    background-color: var(--foam) !important;
+}
+.barButtonMain_j9Vvzj {
+    color: var(--highlightLow) !important;
+}
+.barButtonAlt_j9Vvzj {
+    color: var(--highlightMed) !important;
+}
+
+/* ---------------------------- Tooltips ---------------------------- */
+
+.tooltip__44b0c {
+    background-color: var(--base) !important;
+    color: var(--text) !important;
+    border: 1px solid var(--overlay) !important;
+}
+
+/* ---------------------------- Mentions ---------------------------- */
+
+.mentioned__5345c:before {
+    background-color: var(--rose) !important;
+}
+
+
+.mention {
+    background-color: rgba(var(--rose), 0.1) !important;
+    /* Adjust alpha for intensity */
+    color: var(--rose) !important;
+    font-weight: bold !important;
+}
+
+.mentioned_SY_P2T {
+    background-color: color-mix(in srgb, var(--rose), transparent 80%) !important;
+}
+
+.replying_SY_P2T {
+    /* Reply */
+    background-color: color-mix(in srgb, var(--foam), transparent 80%) !important;
+}
+
+.message_SY_P2T.cozyMessage_SY_P2T.replying_SY_P2T.wrapper_2i8Bfm.cozy_2i8Bfm.zalgo_2i8Bfm::before {
+    background-color: var(--foam) !important;
+}
+
+.repliedMessageClickableSpine_2i8Bfm {
+    background-color: transparent !important;
+    border-left: 2px solid var(--love) !important;
+    border-top: 2px solid var(--love) !important;
+}
+
+.message_SY_P2T.cozyMessage_SY_P2T.mentioned_SY_P2T.groupStart_SY_P2T.wrapper_2i8Bfm.cozy_2i8Bfm.zalgo_2i8Bfm::before {
+    background-color: var(--rose) !important;
+}
+
+
+
+/* ---------------------------- Onboarding ---------------------------- */
+.scroller_GNEh_C {
+    background-color: var(--surface) !important;
+    border-radius: 25px !important;
+}
+
+.theme-dark.images-dark.container_ybUK7Z.themed_ybUK7Z {
+    background-color: var(--surface) !important;
+    border-radius: 25px !important;
+}
+
+.item_zrUwGA[aria-label="Add Friend"] {
+    background-color: var(--iris) !important;
+    color: var(--base) !important;
+}
+
+.searchBar_wVFOQW {
+    background-color: transparent !important;
+    border-radius: 20px !important;
+}
+
+.inner_a45028 {
+    background-color: var(--overlay) !important;
+    border-radius: 25px !important;
+}
+
+.actionButton_5GqXgh {
+    background-color: var(--overlay) !important;
+
+}
+
+/* Activity Now */
+.nowPlayingColumn_zrUwGA {
+    background: none !important;
+    border: none !important;
+}
+
+.itemCard_-7KzVR {
+    background-color: var(--overlay) !important;
+}
+
+.numberBadge_lMvXrQ,
+.newBadge_SMljHk {
+    background-color: var(--love) !important;
+}
+
+
+
+/* ---------------------------- Settings ---------------------------- */
+
+.sidebarRegion_jnk11m,
+.contentRegion_jnk11m {
+    background-color: var(--overlay) !important;
+}
+
+.accountProfileCard_a9178b {
+    background-color: var(--base) !important;
+}
+
+.background_a9178b,
+.fieldList_a9178b {
+    background-color: var(--overlay) !important;
+}
+
+.closeButton_e76OBR {
+    color: var(--love) !important;
+}
+
+.overlay_P1YEjQ {
+    background-color: var(--surface) !important;
+}
+
+.top_6zZYhF .item_6zZYhF.brand_6zZYhF {
+    background-color: transparent !important;
+}
+
+
+/* ---------------------------- Dialogues ---------------------------- */
+
+
+/* Confirm Delete */
+.root__KoJTP {
+    background-color: var(--overlay) !important;
+}
+
+/* Delete Button */
+.button_9OQtot.lookFilled_9OQtot.colorRed_9OQtot.sizeMedium_9OQtot.grow_9OQtot {
+    background-color: var(--love) !important;
+}
+
+.message_LE5yVN {
+    background-color: var(--overlay) !important;
+    border-radius: 15px !important;
+}
+
+.pro_xW8MJW {
+    color: var(--gold) !important;
+}
+
+/* Search Box */
+.container__55c99 {
+    background-color: var(--overlay) !important;
+}
+
+.voiceFiltersPopout_e2f668{
+    background-color: var(--overlay) !important;
+    border-radius: 15px !important;
+}
+.voiceFiltersFooter_e2f668 {
+    background-color: var(--highlightLow) !important;
+    border-radius: 15px !important;
+}
+
+
+
+/* 
+==================================================================
+
+‼️✨  ROUNDNESS CUSTOMIZATIONS AHEAD  ✨‼️
+
+==================================================================
+Credits: 
+*/
+
+
+/* main.css */
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root {
+    container-name: root;
+    --custom-guild-list-padding: 12px;
+    --panel-backdrop-filter: none;
+
+    /* sizes */
+    --gap: 12px;
+    /* spacing between panels */
+    --divider-thickness: 4px;
+    /* thickness of unread messages divider and highlighted message borders */
+
+    /* animation/transition options */
+    --animations: on;
+    /* turn off to disable all midnight animations/transitions */
+    --list-item-transition: 0.2s ease;
+    /* transition for list items */
+
+    /* top bar options */
+    --move-top-bar-buttons: off;
+    /* turn on to move inbox button to the server list (recommend setting top bar height to 24px) */
+    --custom-app-top-bar-height: 32px;
+    /* height of the titlebar/top bar */
+
+    --small-user-panel: off;
+    /* turn on to make the user panel smaller like in old discord */
+}
+
+.visual-refresh {
+    /* panel separation */
+    .guilds_pog62O
+    /* server list */
+    ,
+    .sidebarList_pog62O
+    /* channel list (includes dm list) */
+    ,
+    .panels_pog62O
+    /* user panel */
+    ,
+    .chat_z_gUBg>.subtitleContainer_z_gUBg
+    /* chat titlebar */
+    ,
+    .chatContent_z_gUBg
+    /* chat */
+    ,
+    .container_86es0b
+    /* member list */
+    ,
+    .content_z_gUBg>.membersWrap_86es0b
+    /* forum post member list */
+    ,
+    .container_zrUwGA>.container_ybUK7Z
+    /* friends titlebar */
+    ,
+    .container_nMe-a6>.container_ybUK7Z
+    /* message requests titlebar */
+    ,
+    .homeWrapper_8iSxT3>.container_ybUK7Z
+    /* nitro page titlebar */
+    ,
+    .container_FrbQJp>.container_ybUK7Z
+    /* vc chat titlebar */
+    ,
+    .container_UU236g>.container_ybUK7Z
+    /* new thread panel */
+    ,
+    .peopleColumn_zrUwGA
+    /* online friends */
+    ,
+    .nowPlayingColumn_zrUwGA
+    /* active now */
+    ,
+    .scroller__59141
+    /* nitro page */
+    ,
+    .container_nMe-a6>.content_z_gUBg
+    /* message requests */
+    ,
+    .shop_Mqg79R
+    /* shop */
+    ,
+    .outer_P1YEjQ.panel_c0bea0
+    /* dm user panel */
+    ,
+    .searchResultsWrap_QHVbp3
+    /* search results */
+    ,
+    .container_BkGrJJ
+    /* forum */
+    ,
+    .chat_UU236g
+    /* new thread panel */
+    ,
+    .container_I4BhVZ
+
+    /* server discovery */
+        {
+        border-radius: var(--radius-lg);
+        border: 1px solid var(--border-subtle);
+        backdrop-filter: var(--panel-backdrop-filter);
+    }
+
+    .base_pog62O
+
+    /* base grid */
+        {
+        display: grid;
+        grid-template-columns: [start] min-content [guildsEnd] min-content [channelsEnd] 1fr [end];
+        grid-template-rows: [top] var(--custom-app-top-bar-height) [titleBarEnd] min-content [noticeEnd] 1fr [contentEnd] min-content [end];
+        grid-template-areas:
+            'titleBar titleBar titleBar'
+            'guildsList notice notice'
+            'guildsList channelsList page'
+            'userPanel userPanel page';
+        gap: 0 var(--gap);
+    }
+
+    .panels_pog62O
+
+    /* user panel */
+        {
+        width: 100%;
+        position: static;
+        grid-area: userPanel;
+        margin: var(--gap) 0 0 0;
+        overflow: hidden;
+        max-width: calc(var(--custom-guild-sidebar-width) + var(--gap) + 4px);
+    }
+
+    .sidebar_pog62O
+
+    /* server list + channel list + user panel group */
+        {
+        margin: 0 0 var(--gap) var(--gap);
+    }
+
+    .guilds_pog62O
+
+    /* server list */
+        {
+        margin-bottom: 0;
+    }
+
+    .scroller_5dqHTG
+
+    /* server list inner scroller */
+        {
+        padding-top: var(--custom-guild-list-padding);
+    }
+
+    .container_H5ozaj {
+        padding-bottom: 0;
+        margin-right: var(--gap);
+    }
+
+    .clickable_f37cb1,
+    .container_H5ozaj,
+    .header_XH4OpX
+
+    /* server name */
+        {
+        background: none;
+    }
+
+    .sidebar_pog62O:after
+
+    /* server list + channel list bottom shadow */
+        {
+        display: none;
+    }
+
+    .chat_z_gUBg
+    /* chat group outer */
+    ,
+    .container_zrUwGA
+
+    /* friends page group outer */
+    ,
+    .page_pog62O {
+        padding-bottom: var(--gap);
+        padding-right: var(--gap);
+        border: none !important;
+        background: none;
+    }
+
+    .page_pog62O>.chat_z_gUBg,
+    .page_pog62O>.container_zrUwGA {
+        padding: 0;
+    }
+
+    .container_ybUK7Z
+
+    /* friends, message requests, + other stuff titlebar */
+        {
+        margin-bottom: var(--gap);
+    }
+
+    .subtitleContainer_z_gUBg
+
+    /* chat titlebar  */
+        {
+        margin-bottom: var(--gap);
+    }
+
+    .title_z_gUBg
+
+    /* chat titlebar inner */
+        {
+        border: none;
+        background: none;
+        margin-bottom: 0;
+    }
+
+    .chatContent_z_gUBg
+
+    /* chat */
+        {
+        overflow: hidden;
+    }
+
+    .container_86es0b
+
+    /* member list */
+        {
+        margin-left: var(--gap);
+        overflow: hidden;
+        height: auto;
+        min-width: var(--custom-member-list-width);
+    }
+
+    .content_z_gUBg>.membersWrap_86es0b
+
+    /* forum post member list */
+        {
+        margin-left: var(--gap);
+        overflow: hidden;
+        height: auto;
+    }
+
+    .members_86es0b
+    /* member list inner */
+    ,
+    .member_86es0b
+
+    /* member list item */
+        {
+        background: none;
+    }
+
+    .resizeHandle_FrbQJp
+
+    /* resize handle */
+        {
+        background: transparent;
+    }
+
+    .privateChannels_u88IQl
+    /* dm list */
+    ,
+    .scroller_Bce46W
+
+    /* dm list inner */
+        {
+        background: none;
+    }
+
+    .scroller_Bce46W
+
+    /* dm list inner */
+        {
+        margin-bottom: 0;
+    }
+
+    .tabBody_zrUwGA
+
+    /* online friends + active now group outer */
+        {
+        background: none;
+    }
+
+    .nowPlayingColumn_zrUwGA
+
+    /* active now */
+        {
+        margin-left: var(--gap);
+    }
+
+    .container_GNEh_C
+
+    /* active now inner */
+        {
+        background: none;
+    }
+
+    .scroller_GNEh_C
+
+    /* active now inner */
+        {
+        border: none;
+    }
+
+    .homeWrapper_8iSxT3
+
+    /* nitro page group inner */
+        {
+        border: none;
+        background: none;
+    }
+
+    .applicationStore_6U3jXZ
+
+    /* nitro page group outer */
+        {
+        background: none;
+    }
+
+    .shop_Mqg79R
+
+    /* shop */
+        {
+        overflow: hidden;
+        height: auto;
+    }
+
+    .shop_XBXDcd
+
+    /* shop inner scroller */
+        {
+        margin-top: calc(var(--custom-channel-header-height) * -1 - 16px);
+    }
+
+    .outer_P1YEjQ.panel_c0bea0
+
+    /* dm user panel */
+        {
+        margin-left: var(--gap);
+        overflow: hidden;
+        height: auto;
+        min-width: 340px;
+    }
+
+    .searchResultsWrap_QHVbp3
+
+    /* search results */
+        {
+        margin-left: var(--gap);
+    }
+
+    .notice_Q02kKo
+
+    /* notice banner */
+        {
+        margin: 0 var(--gap) var(--gap) 0;
+        border-radius: var(--radius-md);
+    }
+
+    .callContainer_hbKzX7
+
+    /* vc container */
+        {
+        border-radius: var(--radius-lg) !important;
+        border: 1px solid var(--border-subtle);
+        overflow: hidden;
+    }
+
+    .container_FrbQJp
+
+    /* vc chat + titlebar group */
+        {
+        border: none;
+        background: none;
+    }
+
+    .chat_fjXxyy::before
+
+    /* vc chat shadow */
+        {
+        display: none;
+    }
+
+    .channelChatWrapper_hbKzX7
+
+    /* vc chat + titlebar group outer */
+        {
+        background: none;
+    }
+
+    .page_pog62O>.chatLayerWrapper_FrbQJp
+
+    /* forum/thread chat outer */
+        {
+        margin: 0 var(--gap) var(--gap) 0;
+        height: calc(100% - var(--gap));
+    }
+
+    .container_FrbQJp
+
+    /* forum/thread chat */
+        {
+        padding-left: calc((var(--gap) - var(--chat-resize-handle-width)));
+    }
+
+    .container_UU236g
+
+    /* new thread panel */
+        {
+        background: none;
+    }
+
+    .chat_UU236g::before
+
+    /* new thread panel chat shadow */
+        {
+        display: none;
+    }
+
+    .container_I4BhVZ
+
+    /* server discovery */
+        {
+        overflow: hidden;
+    }
+
+    .backdrop_Y0eJLL
+
+    /* server discovery top bar */
+        {
+        background-color: var(--background-base-lower);
+    }
+
+    .wrapper_hbKzX7
+
+    /* dm vc wrapper */
+        {
+        background: none;
+        margin-bottom: var(--gap);
+    }
+
+    /* remove excess background from settings  */
+    .standardSidebarView_jnk11m,
+    .contentRegion_jnk11m,
+    .sidebarRegionScroller_jnk11m,
+    .contentRegionScroller_jnk11m {
+        background: none;
+    }
+
+    .standardSidebarView_jnk11m {
+        backdrop-filter: var(--panel-backdrop-filter);
+    }
+
+    /* remove excess backgrounds */
+    .wrapper_gFyPwI
+
+    /* message loading placeholders */
+    ,
+    .wrapper_gFyPwI>.wrapper_oITdBA {
+        background: none;
+    }
+
+    .newMessagesBar_j9Vvzj
+
+    /* unread messages bar */
+        {
+        top: 12px;
+        left: 12px;
+        right: 12px;
+        border-radius: var(--radius-sm);
+        padding: 0 8px;
+    }
+
+    .bottom_t1P8Sn
+
+    /* channel list new unreads pill */
+        {
+        bottom: 12px;
+    }
+
+    .unreadMentionsIndicatorBottom_5dqHTG
+
+    /* server list new pill */
+    ,
+    .unreadMentionsIndicatorTop_5dqHTG {
+        width: calc(var(--guildbar-avatar-size) + var(--custom-guild-list-padding) * 2);
+        padding: calc(var(--custom-guild-list-padding) / 2);
+    }
+
+    /* jank ass solution to only apply padding to treatment 3 */
+    .form_z_gUBg
+
+    /* chat bar outer form */
+        {
+        --space-8: 16px;
+    }
+
+    .channelBottomBarArea_z_gUBg
+
+    /* chat bar inner */
+        {
+        --space-8: 8px;
+    }
+
+    /* get rid of extra space in treatment 2 */
+    .accessoryBar__74017 {
+        padding-top: 0;
+    }
+
+    /* general chat bar improvements */
+    .channelTextArea_z_gUBg
+
+    /* chat bar */
+        {
+        border-radius: var(--radius-md);
+    }
+
+    .themedBackground_2x8-Qn
+
+    /* chat bar inner */
+        {
+        background: none;
+    }
+
+    .slateTextArea_q99V_-
+
+    /* actual typing area */
+        {
+        margin-left: 2px;
+    }
+
+    /* improve unread divider */
+    .divider_4TfzT5 {
+        border-width: var(--divider-thickness);
+        border-radius: var(--divider-thickness);
+    }
+
+    .endCap_4TfzT5 {
+        margin-top: calc(var(--divider-thickness) / -2);
+    }
+
+    /* improve highlight message left edge */
+    .message_SY_P2T.mentioned_SY_P2T::before,
+    .replying_SY_P2T::before,
+    .ephemeral_SY_P2T::before {
+        width: var(--divider-thickness);
+        border-radius: var(--divider-thickness);
+    }
+
+    /* improve server selected marker */
+    .pill_e5445c.wrapper__o8_Xq {
+        width: calc((var(--custom-guild-list-padding) - 4px) / 2 + 4px);
+    }
+
+    .item__o8_Xq {
+        width: 4px;
+        border-radius: 4px;
+        margin-left: calc((var(--custom-guild-list-padding) - 4px) / 2);
+    }
+
+    /* improve embeds */
+    .embedFull_XyW1ZT {
+        border: 4px solid var(--border-normal);
+        border-top-color: var(--border-subtle) !important;
+        border-top-width: 1px;
+        border-bottom-color: var(--border-subtle) !important;
+        border-bottom-width: 1px;
+        border-right-color: var(--border-subtle) !important;
+        border-right-width: 1px;
+    }
+
+    /* improve borders */
+    .reaction_MmKct8
+
+    /* message reactions */
+        {
+        border-width: 2px;
+    }
+
+    /* roundness */
+    .embedFull_XyW1ZT
+    /* embeds */
+    ,
+    .hljs
+    /* code block */
+    ,
+    .imageWrapper_W6wEGA
+    /* image */
+    ,
+    .container_g2fiji
+
+    /* thread link */
+        {
+        border-radius: var(--radius-md);
+    }
+
+    .outer_P1YEjQ
+    /* profile outer */
+    ,
+    .contentWrapper_58b0l2
+
+    /* gif panel */
+        {
+        border-radius: var(--radius-lg);
+    }
+
+    .inner_P1YEjQ
+
+    /* profile inner */
+        {
+        border-radius: calc(var(--radius-lg) - 4px);
+    }
+
+    .outer_P1YEjQ
+
+    /* profile outer */
+        {
+        border: 1px solid var(--border-subtle);
+    }
+
+    .root_NxZlvf {
+        background: none;
+    }
+}
+
+
+[class*='scroll'] {
+    will-change: scroll-position;
+}
+
+.burstGlow_MmKct8 {
+    display: none;
+}
+
+
+
+/* transparency-blur.css */
+@property --panel-blur {
+    syntax: 'on | off';
+    inherits: false;
+    initial-value: off;
+}
+
+@container root style(--panel-blur: on) {
+    .visual-refresh {
+        body {
+            --panel-backdrop-filter: blur(var(--blur-amount));
+        }
+
+        .popoverReactionHoverBar_f84418
+        /* message hover quick action bar */
+        ,
+        .tooltip_3_v8qp
+
+        /* tooltips */
+            {
+            background: var(--bg-floating);
+        }
+
+        .menu_M3qk4j
+        /* context menus */
+        ,
+        .contentWrapper_58b0l2
+        /* emoji/gif panel */
+        ,
+        .root__KoJTP
+        /* modals like invite */
+        ,
+        .outer_P1YEjQ
+        /* small profile popup */
+        ,
+        .autocomplete_rg6La1
+        /* autocomplete */
+        ,
+        .container__55c99
+        /* search suggestions */
+        ,
+        .messagesPopoutWrap_6bgemo
+        /* inbox */
+        ,
+        .popout_j5xNzb
+
+        /* channel hover popout */
+            {
+            background: var(--bg-floating);
+        }
+    }
+}
+
+@property --transparency-tweaks {
+    syntax: 'on | off';
+    inherits: false;
+    initial-value: off;
+}
+
+@container root style(--transparency-tweaks: on) {
+    .visual-refresh {
+
+        .formWithLoadedChatInput_z_gUBg:before,
+        .children_ybUK7Z:after {
+            display: none;
+        }
+    }
+}
+
+
+@container root style(--small-user-panel: on) {
+    .visual-refresh {
+        .base_pog62O {
+            grid-template-areas:
+                'titleBar titleBar titleBar'
+                'guildsList notice notice'
+                'guildsList channelsList page'
+                'guildsList userPanel page';
+        }
+    }
+}
+
+
+
+/* More Animations */
+
+@keyframes slideInFromBottom {
+    from {
+        transform: translateY(100%);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideInFromRight {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+/*
+===========================
+USER POPOUT CARD 
+===========================
+*/
+#popout_43 {
+    animation: slideInFromBottom 0.3s ease-out;
+    transform: translateY(0);
+    will-change: transform;
+}
+
+/*
+===========================
+Server Member List
+===========================
+*/
+.container_86es0b {
+    animation: slideInFromRight 0.4s ease-out;
+    will-change: transform;
+    transform: translateX(0);
+    opacity: 1;
+}
+
+/* 
+===========================
+Collapsible Search Bar 
+===========================
+*/
+.search_bWCaDq {
+    width: 20px !important;
+    transition: width 0.3s ease-in-out !important;
+    margin-left: -10px !important;
+    margin-bottom: 1px !important;
+    margin-right: 20px !important;
+    border-radius: 100px !important;
+}
+
+.search_bWCaDq:hover,
+.search_bWCaDq:focus-within {
+    width: 220px !important;
+    right: unset !important;
+    background-color: var(--base) !important;
+}
+
+/* Search text handling */
+.search_bWCaDq:not(:focus-within) .public-DraftEditorPlaceholder-inner,
+.search_bWCaDq:not(:focus-within) .searchFilter_tknKcK,
+.search_bWCaDq:not(:focus-within) .searchAnswer_tknKcK,
+.search_bWCaDq:not(:focus-within) .public-DraftStyleDefault-block {
+    opacity: 0 !important;
+    transition: opacity 0.2s ease-in-out !important;
+}
+
+.search_bWCaDq:not(:focus-within):hover .searchFilter_tknKcK,
+.search_bWCaDq:not(:focus-within):hover .searchAnswer_tknKcK,
+.search_bWCaDq:not(:focus-within):hover .public-DraftStyleDefault-block {
+    opacity: 1 !important;
+}
+
+/* Search bar container */
+.searchBar_i16Ad0 {
+    position: sticky !important;
+    background-color: transparent !important;
+    border-radius: 100px;
+}
+
+/* Main search icon */
+.icon_i16Ad0 {
+    position: absolute !important;
+    right: 0.1 !important;
+    top: 50% !important;
+    transform: translateY(-50%);
+    cursor: pointer !important;
+    padding: 6px 14px 6px 15px !important;
+    margin-right: -8px !important;
+}
+
+.icon_i16Ad0 svg {
+    width: 18px !important;
+    height: 19px !important;
+}
+
+/* Clear icon adjustments */
+.clear_fea832 {
+    right: 12px !important;
+    bottom: 4px !important;
+    bottom: 50% !important;
+    z-index: 3 !important;
+    opacity: 0 !important;
+    transition: opacity 0.2s ease-in-out !important;
+}
+
+.search_bWCaDq:focus-within .clear_fea832 {
+    opacity: 1 !important;
+}
+
+.search_bWCaDq:not(:focus-within) .clear_fea832 {
+    display: none !important;
+}
+
+.search_bWCaDq:focus-within .DraftEditor-editorContainer {
+    width: 160px !important;
+    padding-right: 32px !important;
+    margin-left: 8px !important;
+}
+
+/* Placeholder text */
+.public-DraftEditorPlaceholder-inner {
+    padding-top: 1px !important;
+    padding-left: 30px !important;
+    transition: opacity 0.2s ease-in-out !important;
+}
+
+.search_bWCaDq:not(:focus-within) .iconContainer_fea832>svg:last-child {
+    display: none !important;
+}
+
+.search_bWCaDq:not(:focus-within) .iconContainer_fea832>svg:first-child {
+    display: block !important;
+}
