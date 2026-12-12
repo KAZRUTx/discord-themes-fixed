@@ -1,0 +1,1526 @@
+/**
+ * @name Kotten
+ * @description Pre-2022 Discord Mobile App Theme.
+ * @author Blade0
+ * @authorId 1124341362955919371
+ * @version 1
+ * @updateUrl https://blade04208.github.io/kotten/kotten.theme.css
+ * @source https://github.com/Blade04208/kotten
+ * @invite KEcCnVuTV7
+ */
+
+/*
+ * Fixed for the 2026 Discord UI by KAZRUTx
+ * Part of the Fixed Discord Themes (FDT) project
+ *   More themes: https://KAZRUTx.github.io/discord-themes-fixed/
+ *   Source:      https://github.com/KAZRUTx/discord-themes-fixed
+ *
+ * Original theme by Blade0: https://github.com/Blade04208/kotten
+ * Unofficial update. Report problems with this fix to our repo, not the original author.
+ */
+
+/* @import url(https://davart154.github.io/Themes/Icon%20Revert%202023/2023%20Icon%20Revert.css);  */
+/* DavArt154's Icon Revert. May cause lag, so disabled by default. */
+
+/*FDT: Implemented import*/
+
+@font-face{font-family:Whitney;font-style:normal;font-weight:300;src:url(https://cdn.jsdelivr.net/gh/Overimagine1/old-discord-font/fonts/46933da896ba96126074286056614542.woff2) format("woff2")}@font-face{font-family:Whitney;font-style:italic;font-weight:300;src:url(https://cdn.jsdelivr.net/gh/Overimagine1/old-discord-font/fonts/1651ce6325c0da043476ace0bec3971b.woff2) format("woff2")}@font-face{font-family:Whitney;font-style:normal;font-weight:400;src:url(https://cdn.jsdelivr.net/gh/Overimagine1/old-discord-font/fonts/24bda95d153a319704c33329f3ab84bb.woff2) format("woff2")}@font-face{font-family:Whitney;font-style:italic;font-weight:400;src:url(https://cdn.jsdelivr.net/gh/Overimagine1/old-discord-font/fonts/7f18f1d5ab6ded7cf71bbc1f907ee3d4.woff2) format("woff2")}@font-face{font-family:Whitney;font-style:normal;font-weight:500;src:url(https://cdn.jsdelivr.net/gh/Overimagine1/old-discord-font/fonts/cf4a8a10bbdf9b775fad41e0b9921c84.woff2) format("woff2")}@font-face{font-family:Whitney;font-style:italic;font-weight:500;src:url(https://cdn.jsdelivr.net/gh/Overimagine1/old-discord-font/fonts/9cfa747e897c772d25efd8e4a42a005e.woff2) format("woff2")}@font-face{font-family:Whitney;font-style:normal;font-weight:600;src:url(https://cdn.jsdelivr.net/gh/Overimagine1/old-discord-font/fonts/f9e7047f6447547781512ec4b977b2ab.woff2) format("woff2")}@font-face{font-family:Whitney;font-style:italic;font-weight:600;src:url(https://cdn.jsdelivr.net/gh/Overimagine1/old-discord-font/fonts/21070f52a8a6a61edef9785eaf303fb8.woff2) format("woff2")}@font-face{font-family:Whitney;font-style:normal;font-weight:700;src:url(https://cdn.jsdelivr.net/gh/Overimagine1/old-discord-font/fonts/f9c8fcfa7dcc5d6a291a6ebbe3bb847e.woff2) format("woff2")}@font-face{font-family:Whitney;font-style:italic;font-weight:700;src:url(https://cdn.jsdelivr.net/gh/Overimagine1/old-discord-font/fonts/5e1649183589023fb24667a369af585d.woff2) format("woff2")}@font-face{font-family:ABC Ginto Normal;font-style:normal;font-weight:300;src:url(https://cdn.jsdelivr.net/gh/Overimagine1/old-discord-font/fonts/ab688947d482808a0b3347f84ebb17a9.woff2) format("woff2")}@font-face{font-family:ABC Ginto Normal;font-style:italic;font-weight:300;src:url(https://cdn.jsdelivr.net/gh/Overimagine1/old-discord-font/fonts/0635f419b122d24f9f60ac4d1066cbc6.woff2) format("woff2")}@font-face{font-family:ABC Ginto Normal;font-style:normal;font-weight:400;src:url(https://cdn.jsdelivr.net/gh/Overimagine1/old-discord-font/fonts/91dcabd038a2e07ea6fbe7ddb625ecfb.woff2) format("woff2")}@font-face{font-family:ABC Ginto Normal;font-style:italic;font-weight:400;src:url(https://cdn.jsdelivr.net/gh/Overimagine1/old-discord-font/fonts/ea053183733605b24806f222b067b1e1.woff2) format("woff2")}@font-face{font-family:ABC Ginto Normal;font-style:normal;font-weight:500;src:url(https://cdn.jsdelivr.net/gh/Overimagine1/old-discord-font/fonts/9491a199bd318f1fc38711fb5067f401.woff2) format("woff2")}@font-face{font-family:ABC Ginto Normal;font-style:italic;font-weight:500;src:url(https://cdn.jsdelivr.net/gh/Overimagine1/old-discord-font/fonts/f0cf30536a7fa447f0c45fdb3b2a6f28.woff2) format("woff2")}@font-face{font-family:ABC Ginto Normal;font-style:normal;font-weight:700;src:url(https://cdn.jsdelivr.net/gh/Overimagine1/old-discord-font/fonts/7d66dfcf8e39f27f163fba8d79577fd8.woff2) format("woff2")}@font-face{font-family:ABC Ginto Normal;font-style:italic;font-weight:700;src:url(https://cdn.jsdelivr.net/gh/Overimagine1/old-discord-font/fonts/9a07cb5ae387a52309b7198543ae5e02.woff2) format("woff2")}@font-face{font-family:ABC Ginto Nord;font-style:normal;font-weight:300;src:url(https://cdn.jsdelivr.net/gh/Overimagine1/old-discord-font/fonts/5e6f352adb4a6b55ed230f2f91769156.woff2) format("woff2")}@font-face{font-family:ABC Ginto Nord;font-style:italic;font-weight:300;src:url(https://cdn.jsdelivr.net/gh/Overimagine1/old-discord-font/fonts/30b475dcfa1e8b74d815946e4c18ee09.woff2) format("woff2")}@font-face{font-family:ABC Ginto Nord;font-style:normal;font-weight:400;src:url(https://cdn.jsdelivr.net/gh/Overimagine1/old-discord-font/fonts/1ace668db419a5014cf75bc116321af3.woff2) format("woff2")}@font-face{font-family:ABC Ginto Nord;font-style:italic;font-weight:400;src:url(https://cdn.jsdelivr.net/gh/Overimagine1/old-discord-font/fonts/50510b66614a2f395530c61b7c9b6827.woff2) format("woff2")}@font-face{font-family:ABC Ginto Nord;font-style:normal;font-weight:500;src:url(https://cdn.jsdelivr.net/gh/Overimagine1/old-discord-font/fonts/9e94673570e295b6fb5d4456c4211015.woff2) format("woff2")}@font-face{font-family:ABC Ginto Nord;font-style:italic;font-weight:500;src:url(https://cdn.jsdelivr.net/gh/Overimagine1/old-discord-font/fonts/6603a2fb4d2bc997e023972a51938144.woff2) format("woff2")}@font-face{font-family:ABC Ginto Nord;font-style:normal;font-weight:700;src:url(https://cdn.jsdelivr.net/gh/Overimagine1/old-discord-font/fonts/87c79174865938aedf188b7344fb0428.woff2) format("woff2")}@font-face{font-family:ABC Ginto Nord;font-style:italic;font-weight:700;src:url(https://cdn.jsdelivr.net/gh/Overimagine1/old-discord-font/fonts/d93311938f51e8608a5d5cb2ea975157.woff2) format("woff2")}@font-face{font-family:ABC Ginto Nord;font-style:normal;font-weight:800;src:url(https://cdn.jsdelivr.net/gh/Overimagine1/old-discord-font/fonts/bc5af8e71e27d363e2eeac75c9628922.woff2) format("woff2")}@font-face{font-family:ABC Ginto Nord;font-style:italic;font-weight:800;src:url(https://cdn.jsdelivr.net/gh/Overimagine1/old-discord-font/fonts/dc407fd65057fce34a56bf7b6ebb0b9f.woff2) format("woff2")}:root{--font-primary:Whitney,"Helvetica Neue",Helvetica,Arial,sans-serif;--font-display:Whitney,"ABC Ginto Normal","Helvetica Neue",Helvetica,Arial,sans-serif;--font-headline:Whitney,"ABC Ginto Nord","Helvetica Neue",Helvetica,Arial,sans-serif}:lang(ko),:root{--font-code:Consolas,"Andale Mono WT","Andale Mono","Lucida Console","Lucida Sans Typewriter","DejaVu Sans Mono","Bitstream Vera Sans Mono","Liberation Mono","Nimbus Mono L",Monaco,"Courier New",Courier,monospace}:lang(ko){--font-primary:Whitney,"Apple SD Gothic Neo",NanumBarunGothic,"\B9D1\C740   \ACE0\B515","Malgun Gothic",Gulim,êµ´ë¦¼,Dotum,ë‹ì›€,"Helvetica Neue",Helvetica,Arial,sans-serif;--font-display:Whitney,"ABC Ginto Normal","Apple SD Gothic Neo",NanumBarunGothic,"\B9D1\C740   \ACE0\B515","Malgun Gothic",Gulim,êµ´ë¦¼,Dotum,ë‹ì›€,"Helvetica Neue",Helvetica,Arial,sans-serif;--font-headline:Whitney,"ABC Ginto Nord","Apple SD Gothic Neo",NanumBarunGothic,"\B9D1\C740   \ACE0\B515","Malgun Gothic",Gulim,êµ´ë¦¼,Dotum,ë‹ì›€,"Helvetica Neue",Helvetica,Arial,sans-serif}:lang(ja){--font-primary:Whitney,"Hiragino Sans","\30D2\30E9\30AE\30CE\89D2\30B4   ProN W3","Hiragino Kaku Gothic ProN",ãƒ¡ã‚¤ãƒªã‚ª,Meiryo,Osaka,"MS PGothic","Helvetica Neue",Helvetica,Arial,sans-serif;--font-display:Whitney,"ABC Ginto Normal","Hiragino Sans","\30D2\30E9\30AE\30CE\89D2\30B4   ProN W3","Hiragino Kaku Gothic ProN",ãƒ¡ã‚¤ãƒªã‚ª,Meiryo,Osaka,"MS PGothic","Helvetica Neue",Helvetica,Arial,sans-serif;--font-headline:Whitney,"ABC Ginto Nord","Hiragino Sans","\30D2\30E9\30AE\30CE\89D2\30B4   ProN W3","Hiragino Kaku Gothic ProN",ãƒ¡ã‚¤ãƒªã‚ª,Meiryo,Osaka,"MS PGothic","Helvetica Neue",Helvetica,Arial,sans-serif}:lang(ja),:lang(zh-CN){--font-code:Consolas,"Andale Mono WT","Andale Mono","Lucida Console","Lucida Sans Typewriter","DejaVu Sans Mono","Bitstream Vera Sans Mono","Liberation Mono","Nimbus Mono L",Monaco,"Courier New",Courier,monospace}:lang(zh-CN){--font-primary:Whitney,"Microsoft YaHei New",å¾®è½¯é›…é»‘,"Microsoft Yahei","Microsoft JhengHei",å®‹ä½“,SimSun,"Helvetica Neue",Helvetica,Arial,sans-serif;--font-display:Whitney,"ABC Ginto Normal","Microsoft YaHei New",å¾®è½¯é›…é»‘,"Microsoft Yahei","Microsoft JhengHei",å®‹ä½“,SimSun,"Helvetica Neue",Helvetica,Arial,sans-serif;--font-headline:Whitney,"ABC Ginto Nord","Microsoft YaHei New",å¾®è½¯é›…é»‘,"Microsoft Yahei","Microsoft JhengHei",å®‹ä½“,SimSun,"Helvetica Neue",Helvetica,Arial,sans-serif}:lang(zh-TW){--font-primary:Whitney,"Microsoft JhengHei",å¾®è»Ÿæ­£é»‘é«”,"Microsoft JhengHei UI","Microsoft YaHei",å¾®è»Ÿé›…é»‘,å®‹ä½“,SimSun,"Helvetica Neue",Helvetica,Arial,sans-serif;--font-display:Whitney,"ABC Ginto Normal","Microsoft JhengHei",å¾®è»Ÿæ­£é»‘é«”,"Microsoft JhengHei UI","Microsoft YaHei",å¾®è»Ÿé›…é»‘,å®‹ä½“,SimSun,"Helvetica Neue",Helvetica,Arial,sans-serif;--font-headline:Whitney,"ABC Ginto Nord","Microsoft JhengHei",å¾®è»Ÿæ­£é»‘é«”,"Microsoft JhengHei UI","Microsoft YaHei",å¾®è»Ÿé›…é»‘,å®‹ä½“,SimSun,"Helvetica Neue",Helvetica,Arial,sans-serif;--font-code:Consolas,"Andale Mono WT","Andale Mono","Lucida Console","Lucida Sans Typewriter","DejaVu Sans Mono","Bitstream Vera Sans Mono","Liberation Mono","Nimbus Mono L",Monaco,"Courier New",Courier,monospace}
+
+
+:root {
+    --settingsicons_v: var(--settingsicons_s, var(--settingsicons, 1));
+    --use-settingsicons: calc(var(--settingsicons_v) / (var(--settingsicons_v) + 0.00000000000000000000001));
+    --settingsicons-size: 18px;
+    --settingsicons-gap: 14px;
+
+    --settingsicons-default: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/questionmark.png);
+    --settingsicons-myaccount: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/account.png);
+    --settingsicons-profile: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/profile.png);
+    --settingsicons-social: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/friendrequests.png);
+    --settingsicons-privacy: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/privacy.png);
+    --settingsicons-family: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/family.png);
+    --settingsicons-apps: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/apps.png);
+    --settingsicons-sessions: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/sessions.png);
+    --settingsicons-connections: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/connections.png);
+    --settingsicons-clips: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/clips.png);
+    --settingsicons-nitro: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/nitro.png);
+    --settingsicons-boosts: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/boosts.png);
+    --settingsicons-subscriptions: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/subscriptions.png);
+    --settingsicons-gifts: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/gift.png);
+    --settingsicons-billing: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/billing.png);
+    --settingsicons-appearance: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/appearance.png);
+    --settingsicons-accessibility: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/accessibility.png);
+    --settingsicons-voice: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/voice.png);
+    --settingsicons-clickergame: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/clickergame.png);
+    --settingsicons-powermode: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/party.png);
+    --settingsicons-text: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/text.png);
+    --settingsicons-notifications: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/notifications.png);
+    --settingsicons-keybinds: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/keybinds.png);
+    --settingsicons-language: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/language.png);
+    --settingsicons-windows: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/windows.png);
+    --settingsicons-linux: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/linux.png);
+    --settingsicons-streamermode: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/streamermode.png);
+    --settingsicons-advanced: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/advanced.png);
+    --settingsicons-activityprivacy: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/activityprivacy.png);
+    --settingsicons-games: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/games.png);
+    --settingsicons-overlay: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/overlay.png);
+    --settingsicons-bd-settings: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/settings.png);
+    --settingsicons-bd-updates: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/updates.png);
+    --settingsicons-bd-customcss: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/customcss.png);
+    --settingsicons-bd-plugins: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/plugins.png);
+    --settingsicons-bd-themes: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/themes.png);
+    --settingsicons-vc-cloud: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/cloud.png);
+    --settingsicons-vc-backup-restore: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/backuprestore.png);
+    --settingsicons-changelog: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/changelog.png);
+    --settingsicons-merchandise: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/merchandise.png);
+    --settingsicons-hypesquad: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/hypesquad.png);
+    --settingsicons-experiments: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/experiments.png);
+    --settingsicons-developer: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/developer.png);
+    --settingsicons-hotspots: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/hotspots.png);
+    --settingsicons-dismissable: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/dismissable.png);
+    --settingsicons-paymentmodals: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/paymentmodals.png);
+    --settingsicons-revenue: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/revenue.png);
+    --settingsicons-virtualcurrency: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/virtualcurrency.png);
+    --settingsicons-designsystem: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/designsystem.png);
+    --settingsicons-textplayground: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/textplayground.png);
+    --settingsicons-textcomponent: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/textcomponent.png);
+    --settingsicons-messagelink: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/messagelink.png);
+    --settingsicons-profilepreview: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/profilepreview.png);
+    --settingsicons-nameplates: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/nameplate.png);
+    --settingsicons-settingstree: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/settingstree.png);
+    --settingsicons-logout: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/logout.png);
+
+    --settingsicons-overview: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/overview.png);
+    --settingsicons-engagement: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/engagement.png);
+    --settingsicons-boostperks: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/boosts.png);
+    --settingsicons-emotes: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/emotes.png);
+    --settingsicons-stickers: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/stickers.png);
+    --settingsicons-soundboard: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/soundboard.png);
+    --settingsicons-members: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/members.png);
+    --settingsicons-roles: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/roles.png);
+    --settingsicons-invites: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/invites.png);
+    --settingsicons-access: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/access.png);
+    --settingsicons-widgets: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/widgets.png);
+    --settingsicons-appdirectory: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/appdirectory.png);
+    --settingsicons-moderation: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/moderation.png);
+    --settingsicons-audit: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/audit.png);
+    --settingsicons-bans: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/bans.png);
+    --settingsicons-automod: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/introductions.png);
+    --settingsicons-community: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/community.png);
+    --settingsicons-introductions: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/introductions.png);
+    --settingsicons-analytics: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/analytics.png);
+    --settingsicons-welcome: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/welcome.png);
+    --settingsicons-monetization: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/virtualcurrency.png);
+    --settingsicons-booststatus: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/booststatus.png);
+    --settingsicons-template: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/template.png);
+    --settingsicons-delete: url(https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/svgs/settingsicons/delete.png);
+}
+
+body #app-mount .sidebarRegion_jnk11m:has(.item_6zZYhF:not([data-tab-id]) ~ .item_6zZYhF:not([data-tab-id]) ~ .item_6zZYhF:not([data-tab-id])) {
+    --use-settingsicons: 0 !important;
+}
+body #app-mount .sidebarRegion_jnk11m {
+    flex-basis: calc(218px + (var(--use-settingsicons) * (var(--settingsicons-size) + var(--settingsicons-gap)))) !important;
+}
+body #app-mount .sidebar_jnk11m,
+body #app-mount .layer_Fd0FEH ~ .layer_Fd0FEH .sidebar_jnk11m {
+    width: calc(218px + (var(--use-settingsicons) * (var(--settingsicons-size) + var(--settingsicons-gap)))) !important;
+}
+.sidebar_jnk11m .side_6zZYhF .item_6zZYhF {
+    --settingsicons-icon: var(--settingsicons-default);
+    display: flex;
+    align-items: center;
+}
+.sidebar_jnk11m .side_6zZYhF .item_6zZYhF > div {
+    flex: 1 1 auto;
+}
+.sidebar_jnk11m .side_6zZYhF .item_6zZYhF::before,
+.sidebar_jnk11m .side_6zZYhF .item_6zZYhF::after {
+    content: "";
+    flex: 0 0 auto;
+    width: calc(var(--use-settingsicons) * var(--settingsicons-size));
+    height: calc(var(--use-settingsicons) * var(--settingsicons-size));
+    margin-right: calc(var(--use-settingsicons) * var(--settingsicons-size)/2);
+}
+.sidebar_jnk11m .side_6zZYhF .item_6zZYhF::before {
+    background: currentColor;
+    z-index: 2;
+    -webkit-mask: var(--settingsicons-icon) center/contain no-repeat;
+}
+.sidebar_jnk11m .side_6zZYhF .item_6zZYhF::after {
+    position: absolute;
+    z-index: 1;
+    background: var(--settingsicons-icon) center/contain no-repeat;
+}
+
+.sidebar_jnk11m .side_6zZYhF .item_6zZYhF.bd-settings-tab,
+.sidebar_jnk11m .side_6zZYhF .item_6zZYhF.vc-settings,
+#app-mount .standardSidebarView_jnk11m:has(.bd-settings-tab[aria-selected="true"]) .contentColumn_jnk11m,
+#app-mount .standardSidebarView_jnk11m:has(.vc-settings[aria-selected="true"]) .contentColumn_jnk11m {
+    --settingsicons-icon: var(--settingsicons-bd-settings) !important;
+}
+.sidebar_jnk11m .side_6zZYhF .item_6zZYhF.bd-updates-tab,
+.sidebar_jnk11m .side_6zZYhF .item_6zZYhF.vc-updater,
+#app-mount .standardSidebarView_jnk11m:has(.bd-updates-tab[aria-selected="true"]) .contentColumn_jnk11m,
+#app-mount .standardSidebarView_jnk11m:has(.bd-updater[aria-selected="true"]) .contentColumn_jnk11m {
+    --settingsicons-icon: var(--settingsicons-bd-updates) !important;
+}
+.sidebar_jnk11m .side_6zZYhF .item_6zZYhF.bd-customcss-tab,
+#app-mount .standardSidebarView_jnk11m:has(.bd-customcss-tab[aria-selected="true"]) .contentColumn_jnk11m {
+    --settingsicons-icon: var(--settingsicons-bd-customcss) !important;
+}
+.sidebar_jnk11m .side_6zZYhF .item_6zZYhF.bd-plugins-tab,
+.sidebar_jnk11m .side_6zZYhF .item_6zZYhF.vc-plugins ,
+#app-mount .standardSidebarView_jnk11m:has(.bd-plugins-tab[aria-selected="true"]) .contentColumn_jnk11m,
+#app-mount .standardSidebarView_jnk11m:has(.vc-plugins[aria-selected="true"]) .contentColumn_jnk11m{
+    --settingsicons-icon: var(--settingsicons-bd-plugins) !important;
+}
+.sidebar_jnk11m .side_6zZYhF .item_6zZYhF.bd-themes-tab,
+.sidebar_jnk11m .side_6zZYhF .item_6zZYhF.vc-themes,
+#app-mount .standardSidebarView_jnk11m:has(.bd-themes-tab[aria-selected="true"]) .contentColumn_jnk11m,
+#app-mount .standardSidebarView_jnk11m:has(.vc-themes[aria-selected="true"]) .contentColumn_jnk11m {
+    --settingsicons-icon: var(--settingsicons-bd-themes) !important;
+}
+.sidebar_jnk11m .side_6zZYhF .item_6zZYhF.vc-cloud,
+#app-mount .standardSidebarView_jnk11m:has(.vc-cloud[aria-selected="true"]) .contentColumn_jnk11m {
+    --settingsicons-icon: var(--settingsicons-vc-cloud) !important;
+}
+.sidebar_jnk11m .side_6zZYhF .item_6zZYhF.vc-backup-restore,
+#app-mount .standardSidebarView_jnk11m:has(.vc-backup-restore[aria-selected="true"]) .contentColumn_jnk11m {
+    --settingsicons-icon: var(--settingsicons-vc-backup-restore) !important;
+}
+
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="My Account" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="my-account-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="my-account-tab" i] {
+    --settingsicons-icon: var(--settingsicons-myaccount);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="Profile Customization" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="profile-customization-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="profile-customization-tab" i] {
+    --settingsicons-icon: var(--settingsicons-profile);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="Content & Social" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="content-&-social-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="content-&-social-tab" i] {
+    --settingsicons-icon: var(--settingsicons-social);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="Data & Privacy" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="data-&-privacy-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="data-&-privacy-tab" i] {
+    --settingsicons-icon: var(--settingsicons-privacy);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="Family Center" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="family-center-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="family-center-tab" i] {
+    --settingsicons-icon: var(--settingsicons-family);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="Authorized Apps" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="authorized-apps-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="authorized-apps-tab" i] {
+    --settingsicons-icon: var(--settingsicons-apps);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="Sessions" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="sessions-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="sessions-tab" i] {
+    --settingsicons-icon: var(--settingsicons-sessions);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="Connections" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="connections-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="connections-tab" i] {
+    --settingsicons-icon: var(--settingsicons-connections);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="Settings Clips" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="settings-clips-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="settings-clips-tab" i] {
+    --settingsicons-icon: var(--settingsicons-clips);
+}
+
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="Discord Nitro" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="discord-nitro-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="discord-nitro-tab" i] {
+    --settingsicons-icon: var(--settingsicons-nitro);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="Nitro Server Boost" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="nitro-server-boost-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="nitro-server-boost-tab" i] {
+    --settingsicons-icon: var(--settingsicons-boosts);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="Subscriptions" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="subscriptions-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="subscriptions-tab" i] {
+    --settingsicons-icon: var(--settingsicons-subscriptions);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="Library Inventory" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="library-inventory-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="library-inventory-tab" i] {
+    --settingsicons-icon: var(--settingsicons-gifts);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="Billing" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="billing-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="billing-tab" i] {
+    --settingsicons-icon: var(--settingsicons-billing);
+}
+
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="Appearance" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="appearance-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="appearance-tab" i] {
+    --settingsicons-icon: var(--settingsicons-appearance);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="Accessibility" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="accessibility-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="accessibility-tab" i] {
+    --settingsicons-icon: var(--settingsicons-accessibility);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="Voice & Video" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="voice-&-video-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="voice-&-video-tab" i] {
+    --settingsicons-icon: var(--settingsicons-voice);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="Clicker Game Settings" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="clicker-game-settings-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="clicker-game-settings-tab" i] {
+    --settingsicons-icon: var(--settingsicons-clickergame);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="Powermode Settings" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="powermode-settings-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="powermode-settings-tab" i] {
+    --settingsicons-icon: var(--settingsicons-powermode);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="Text & Images" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="text-&-images-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="text-&-images-tab" i] {
+    --settingsicons-icon: var(--settingsicons-text);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="Notifications" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="notifications-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="notifications-tab" i] {
+    --settingsicons-icon: var(--settingsicons-notifications);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="Keybinds" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="keybinds-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="keybinds-tab" i] {
+    --settingsicons-icon: var(--settingsicons-keybinds);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="Language" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="language-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="language-tab" i] {
+    --settingsicons-icon: var(--settingsicons-language);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="Windows" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="windows-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="windows-tab" i] {
+    --settingsicons-icon: var(--settingsicons-windows);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="Linux" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="linux-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="linux-tab" i] {
+    --settingsicons-icon: var(--settingsicons-linux);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="Streamer Mode" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="streamer-mode-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="streamer-mode-tab" i] {
+    --settingsicons-icon: var(--settingsicons-streamermode);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="Advanced" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="advanced-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="advanced-tab" i] {
+    --settingsicons-icon: var(--settingsicons-advanced);
+}
+
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="Activity Privacy" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="activity-privacy-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="activity-privacy-tab" i] {
+    --settingsicons-icon: var(--settingsicons-activityprivacy);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="Game Activity" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="game-activity-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="game-activity-tab" i] {
+    --settingsicons-icon: var(--settingsicons-games);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="Overlay" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="overlay-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="overlay-tab" i] {
+    --settingsicons-icon: var(--settingsicons-overlay);
+}
+
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="Changelog" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="changelog-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="changelog-tab" i] {
+    --settingsicons-icon: var(--settingsicons-changelog);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="Merchandise" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="merchandise-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="merchandise-tab" i] {
+    --settingsicons-icon: var(--settingsicons-merchandise);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="Hypesquad Online" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="hypesquad-online-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="hypesquad-online-tab" i] {
+    --settingsicons-icon: var(--settingsicons-hypesquad);
+}
+
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="Experiments" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="experiments-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="experiments-tab" i] {
+    --settingsicons-icon: var(--settingsicons-experiments);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="Developer Options" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="developer-options-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="developer-options-tab" i] {
+    --settingsicons-icon: var(--settingsicons-developer);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="Hotspot Options" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="hotspot-options-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="hotspot-options-tab" i] {
+    --settingsicons-icon: var(--settingsicons-hotspots);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="Dismissible Content Options" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="dismissible-content-options-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="dismissible-content-options-tab" i] {
+    --settingsicons-icon: var(--settingsicons-dismissable);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="Payment Flow Modals" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="payment-flow-modals-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="payment-flow-modals-tab" i] {
+    --settingsicons-icon: var(--settingsicons-paymentmodals);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="Revenue Storybook" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="revenue-storybook-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="revenue-storybook-tab" i] {
+    --settingsicons-icon: var(--settingsicons-revenue);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="Virtual Currency Configuration" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="virtual-currency-configuration-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="virtual-currency-configuration-tab" i] {
+    --settingsicons-icon: var(--settingsicons-virtualcurrency);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="Design System" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="design-system-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="design-system-tab" i] {
+    --settingsicons-icon: var(--settingsicons-designsystem);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="Text Playground" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="text-playground-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="text-playground-tab" i] {
+    --settingsicons-icon: var(--settingsicons-textplayground);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="Text Component" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="text-component-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="text-component-tab" i] {
+    --settingsicons-icon: var(--settingsicons-textcomponent);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="Intl Testing" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="intl-testing-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="intl-testing-tab" i] {
+    --settingsicons-icon: var(--settingsicons-messagelink);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="Profile Effects Preview Tool" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="profile-effects-preview-tool-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="profile-effects-preview-tool-tab" i] {
+    --settingsicons-icon: var(--settingsicons-profilepreview);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="Nameplates Preview Tool" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="nameplates-preview-tool-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="nameplates-preview-tool-tab" i] {
+    --settingsicons-icon: var(--settingsicons-nameplates);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="Web Setting Tree Tool" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="web-setting-tree-tool-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="web-setting-tree-tool-tab" i] {
+    --settingsicons-icon: var(--settingsicons-settingstree);
+}
+
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="Changelog" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="changelog-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="changelog-tab" i] {
+    --settingsicons-icon: var(--settingsicons-changelog);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="Merchandise" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="merchandise-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="merchandise-tab" i] {
+    --settingsicons-icon: var(--settingsicons-merchandise);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="Hypesquad Online" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="hypesquad-online-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="hypesquad-online-tab" i] {
+    --settingsicons-icon: var(--settingsicons-hypesquad);
+}
+
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="Logout" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="logout-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="logout-tab" i] {
+    --settingsicons-icon: var(--settingsicons-logout);
+}
+
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="PROFILE" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="profile-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="profile-tab" i] {
+    --settingsicons-icon: var(--settingsicons-overview);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="OVERVIEW" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="overview-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="overview-tab" i] {
+    --settingsicons-icon: var(--settingsicons-overview);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="ENGAGEMENT" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="engagement-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="engagement-tab" i] {
+    --settingsicons-icon: var(--settingsicons-engagement);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="BOOST_PERKS" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="boost_perks-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="boost_perks-tab" i] {
+    --settingsicons-icon: var(--settingsicons-boostperks);
+}
+
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="EMOJI" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="emoji-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="emoji-tab" i] {
+    --settingsicons-icon: var(--settingsicons-emotes);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="STICKERS" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="stickers-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="stickers-tab" i] {
+    --settingsicons-icon: var(--settingsicons-stickers);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="SOUNDBOARD" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="soundboard-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="soundboard-tab" i] {
+    --settingsicons-icon: var(--settingsicons-soundboard);
+}
+
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="MEMBERS" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="members-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="members-tab" i] {
+    --settingsicons-icon: var(--settingsicons-members);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="ROLES" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="roles-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="roles-tab" i] {
+    --settingsicons-icon: var(--settingsicons-roles);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="PERMISSIONS" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="permissions-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="permissions-tab" i] {
+    --settingsicons-icon: var(--settingsicons-roles);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="INVITES" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="invites-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="invites-tab" i] {
+    --settingsicons-icon: var(--settingsicons-invites);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="INSTANT_INVITES" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="instant_invites-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="instant_invites-tab" i] {
+    --settingsicons-icon: var(--settingsicons-invites);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="ACCESS" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="access-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="access-tab" i] {
+    --settingsicons-icon: var(--settingsicons-access);
+}
+
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="INTEGRATIONS" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="integrations-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="integrations-tab" i] {
+    --settingsicons-icon: var(--settingsicons-widgets);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="APP_DIRECTORY" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="app_directory-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="app_directory-tab" i] {
+    --settingsicons-icon: var(--settingsicons-appdirectory);
+}
+
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="SAFETY" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="safety-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="safety-tab" i] {
+    --settingsicons-icon: var(--settingsicons-moderation);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="MODERATION" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="moderation-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="moderation-tab" i] {
+    --settingsicons-icon: var(--settingsicons-moderation);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="AUDIT_LOG" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="audit_log-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="audit_log-tab" i] {
+    --settingsicons-icon: var(--settingsicons-audit);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="BANS" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="bans-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="bans-tab" i] {
+    --settingsicons-icon: var(--settingsicons-bans);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="GUILD_AUTOMOD" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="guild_automod-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="guild_automod-tab" i] {
+    --settingsicons-icon: var(--settingsicons-automod);
+}
+
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="COMMUNITY" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="community-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="community-tab" i] {
+    --settingsicons-icon: var(--settingsicons-community);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="ONBOARDING" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="onboarding-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="onboarding-tab" i] {
+    --settingsicons-icon: var(--settingsicons-introductions);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="ANALYTICS" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="analytics-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="analytics-tab" i] {
+    --settingsicons-icon: var(--settingsicons-analytics);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="COMMUNITY_WELCOME" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="community_welcome-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="community_welcome-tab" i] {
+    --settingsicons-icon: var(--settingsicons-welcome);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="ROLE_SUBSCRIPTIONS" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="role_subscriptions-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="role_subscriptions-tab" i] {
+    --settingsicons-icon: var(--settingsicons-monetization);
+}
+
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="GUILD_PREMIUM" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="guild_premium-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="guild_premium-tab" i] {
+    --settingsicons-icon: var(--settingsicons-booststatus);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="GUILD_TEMPLATES" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="guild_templates-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="guild_templates-tab" i] {
+    --settingsicons-icon: var(--settingsicons-template);
+}
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[data-tab-id="DELETE" i],
+#app-mount .sidebar_jnk11m .side_6zZYhF .item_6zZYhF[aria-controls="delete-tab" i],
+#app-mount .standardSidebarView_jnk11m .contentColumn_jnk11m[id="delete-tab" i] {
+    --settingsicons-icon: var(--settingsicons-delete);
+}
+
+
+.bd-server-search ~ .item_6zZYhF::before {
+    display: none;
+}
+.sidebar_jnk11m .side_6zZYhF .premiumLabel_2BIbU8 > svg,
+.sidebar_jnk11m .side_6zZYhF .premiumLabel_2BIbU8 img,
+.sidebar_jnk11m .side_6zZYhF .tabBarItemContainer_QdesSd > svg,
+.sidebar_jnk11m .side_6zZYhF .tabBarItemContainer_QdesSd img {
+    transform: scaleX(calc(1 - var(--use-settingsicons)));
+}
+
+@font-face {
+    font-family: Hero New;
+    font-weight: 100;
+    src: url(https://raw.githubusercontent.com/Blade04208/kotten/master/src/fonts/100.otf);
+}
+
+@font-face {
+    font-family: Hero New;
+    font-weight: 100;
+    font-style: italic;
+    src: url(https://raw.githubusercontent.com/Blade04208/kotten/master/src/fonts/100i.otf);
+}
+
+@font-face {
+    font-family: Hero New;
+    font-weight: 200;
+    src: url(https://raw.githubusercontent.com/Blade04208/kotten/master/src/fonts/200.otf);
+}
+
+@font-face {
+    font-family: Hero New;
+    font-weight: 200;
+    font-style: italic;
+    src: url(https://raw.githubusercontent.com/Blade04208/kotten/master/src/fonts/200i.otf);
+}
+
+@font-face {
+    font-family: Hero New;
+    font-weight: 300;
+    src: url(https://raw.githubusercontent.com/Blade04208/kotten/master/src/fonts/300.otf);
+}
+
+@font-face {
+    font-family: Hero New;
+    font-weight: 300;
+    font-style: italic;
+    src: url(https://raw.githubusercontent.com/Blade04208/kotten/master/src/fonts/300i.otf);
+}
+
+@font-face {
+    font-family: Hero New;
+    font-weight: 400;
+    src: url(https://raw.githubusercontent.com/Blade04208/kotten/master/src/fonts/400.otf);
+}
+
+@font-face {
+    font-family: Hero New;
+    font-weight: 400;
+    font-style: italic;
+    src: url(https://raw.githubusercontent.com/Blade04208/kotten/master/src/fonts/400i.otf);
+}
+
+@font-face {
+    font-family: Hero New;
+    font-weight: 500;
+    src: url(https://raw.githubusercontent.com/Blade04208/kotten/master/src/fonts/500.otf);
+}
+
+@font-face {
+    font-family: Hero New;
+    font-weight: 500;
+    font-style: italic;
+    src: url(https://raw.githubusercontent.com/Blade04208/kotten/master/src/fonts/500i.otf);
+}
+
+@font-face {
+    font-family: Hero New;
+    font-weight: 600;
+    src: url(https://raw.githubusercontent.com/Blade04208/kotten/master/src/fonts/600.otf);
+}
+
+@font-face {
+    font-family: Hero New;
+    font-weight: 600;
+    font-style: italic;
+    src: url(https://raw.githubusercontent.com/Blade04208/kotten/master/src/fonts/600i.otf);
+}
+
+@font-face {
+    font-family: Hero New;
+    font-weight: 700;
+    src: url(https://raw.githubusercontent.com/Blade04208/kotten/master/src/fonts/700.otf);
+}
+
+@font-face {
+    font-family: Hero New;
+    font-weight: 700;
+    font-style: italic;
+    src: url(https://raw.githubusercontent.com/Blade04208/kotten/master/src/fonts/700i.otf);
+}
+
+@font-face {
+    font-family: Hero New;
+    font-weight: 800;
+    src: url(https://raw.githubusercontent.com/Blade04208/kotten/master/src/fonts/800.otf);
+}
+
+@font-face {
+    font-family: Hero New;
+    font-weight: 800;
+    font-style: italic;
+    src: url(https://raw.githubusercontent.com/Blade04208/kotten/master/src/fonts/800i.otf);
+}
+
+@font-face {
+    font-family: Hero New;
+    font-weight: 900;
+    src: url(https://raw.githubusercontent.com/Blade04208/kotten/master/src/fonts/900.otf);
+}
+
+@font-face {
+    font-family: Hero New;
+    font-weight: 900;
+    font-style: italic;
+    src: url(https://raw.githubusercontent.com/Blade04208/kotten/master/src/fonts/900i.otf);
+}
+
+@font-face {
+    font-family: Hero New;
+    font-weight: 1000;
+    src: url(https://raw.githubusercontent.com/Blade04208/kotten/master/src/fonts/1000.otf);
+}
+
+@font-face {
+    font-family: Hero New;
+    font-weight: 1000;
+    font-style: italic;
+    src: url(https://raw.githubusercontent.com/Blade04208/kotten/master/src/fonts/1000i.otf);
+}
+
+.nameTag_g6VwXp {
+    display: none;
+}
+
+.avatarWrapper__37e49 {
+    /* left: calc(var(--custom-guild-sidebar-width) - 60px); */
+    bottom: 7px;
+    min-width: 32px;
+    padding: 0px !important;
+    flex: unset;
+    width: calc(var(--custom-guild-sidebar-width) / 5) !important;
+    margin-left: 0px !important;
+    justify-items: center;
+    align-items: center;
+    justify-content: center;
+
+    .avatar_g6VwXp {
+        scale: 0.75;
+    }
+}
+
+.buttons_g6VwXp {
+    gap: 0px;
+
+    .micButtonParent__37e49,
+    .button_Y-8oZW {
+        width: auto;
+    }
+}
+
+.container_g6VwXp {
+    flex-direction: row-reverse;
+    margin-left: calc(var(--custom-guild-sidebar-width) / 5 - 20px) !important;
+    justify-content: center;
+}
+
+.container_g6VwXp {
+    margin-left: 0 !important;
+}
+.accountPopoutButtonWrapper_g6VwXp {
+    flex: 1 1 0;
+    min-width: 0;
+    display: flex;
+    justify-content: center;
+}
+.accountPopoutButtonWrapper_g6VwXp .nameTag_g6VwXp {
+    display: none !important;
+}
+.buttons_g6VwXp {
+    flex: 3 1 0;
+}
+.buttons_g6VwXp > * {
+    flex: 1 1 0;
+    display: flex;
+    justify-content: center;
+}
+
+.recentsIcon_c99c29 {
+    position: fixed;
+    left: 8px;
+    bottom: 12px;
+    min-width: 32px;
+    justify-items: center;
+    align-items: center;
+    justify-content: center;
+    width: calc(var(--custom-guild-sidebar-width) / 5 - 20px);
+    border-radius: 4px;
+
+    &:hover {
+        background: rgba(255, 255, 255, 0.1) !important;
+    }
+}
+
+.container_9U6LUN {
+    position: fixed;
+    width: 100%;
+    top: var(--custom-app-top-bar-height, 32px);
+    left: 0px;
+    height: 32px !important;
+    background: var(--green-400);
+    padding: 0px !important;
+    border-radius: 0px;
+    overflow: hidden;
+    transition: all 0.3s;
+    z-index: 101;
+
+    .horizontal_hkRWAH {
+        flex-direction: column;
+    }
+
+    .largePing_4LJE6I {
+        padding: 0px;
+        background: transparent;
+        color: white !important;
+
+        >path {
+            fill: white;
+        }
+    }
+
+    .labelWrapper_4LJE6I {
+
+        overflow: visible;
+
+        div[class][role="button"] {
+            display: none;
+        }
+
+        a>div>div {
+            color: white !important;
+            font-size: 14px;
+        }
+    }
+
+    .inner_9U6LUN {
+        padding: 4px;
+    }
+
+    &:hover {
+        height: auto !important;
+        border-radius: 0px 0px 8px 8px !important;
+        padding: 16px !important;
+        box-sizing: border-box;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.25) !important;
+        box-shadow: var(--elevation-medium);
+
+        .labelWrapper_4LJE6I div[class][role="button"] {
+            display: block;
+        }
+
+        .rtcConnectionStatus_4LJE6I {
+            height: auto !important;
+        }
+    }
+
+    .button_9U6LUN {
+        background-color: color-mix(in oklab, var(--green-400), white 25%);
+    }
+
+    .actionButtons_9U6LUN {
+        width: 400px;
+        align-self: center;
+    }
+
+    .connection_9U6LUN {
+        height: auto;
+
+        .voiceButtonsContainer_9U6LUN {
+            margin: 0px;
+
+            .button_Y-8oZW {
+                width: 100px;
+                background: var(--red-400);
+
+                .lottieIcon_69Onuk>svg path {
+                    fill: white;
+                }
+            }
+        }
+    }
+}
+
+.app_QbT-Jy:has(.container_9U6LUN) .bar_3zSH5d {
+    background: var(--green-400) !important;
+}
+
+.rtcConnectionStatus_4LJE6I {
+    height: 24px !important;
+}
+
+
+.theme-midnight.theme-midnight, .theme-darker.theme-darker {
+    --app-frame-background: #232428;
+    --background-base-lowest: #232428 !important;
+    --background-base-lower: #323338;
+    --background-base-low: #36373d;
+}
+
+.sidebar_pog62O:has(.container_9U6LUN) {
+    margin-top: 32px;
+    z-index: 101;
+}
+
+.bar_3zSH5d {
+    overflow: visible !important;
+    z-index: 11;
+}
+
+.panels_pog62O {
+    bottom: 0px;
+    left: 0px;
+    width: 100%;
+    border-radius: 0px;
+    background-color: color-mix(in srgb, var(--background-base-lowest), black 10%);
+}
+
+.theme-dark {
+    --background-base-lowest: color-mix(in srgb, var(--background-base-low), black 35%) !important;
+}
+
+.sidebarList_pog62O,
+.container_H5ozaj,
+.privateChannels_u88IQl {
+    background: var(--background-base-lower);
+    border-radius: 8px 8px 0px 0px;
+    border: 0;
+}
+
+.scroller_Bce46W {
+    background: var(--background-base-lower);
+}
+
+.sidebarList_pog62O {
+    margin-right: 8px;
+}
+
+.page_pog62O {
+    border-radius: 8px 8px 0px 0px;
+
+}
+
+.chat_z_gUBg {
+    border: none !important;
+}
+
+.page_pog62O:has(.members_86es0b) {
+    .title_z_gUBg {
+        width: calc(100% - var(--custom-member-list-width) - 8px);
+        overflow: hidden;
+        border-radius: 8px 8px 0px 0px;
+    }
+
+    .chatContent_z_gUBg {
+        margin-right: 8px;
+    }
+}
+
+.themedBackground_2x8-Qn,
+.channelTextArea_z_gUBg {
+    background: transparent !important;
+    border: none;
+}
+
+.footer_NOlkhE .scrollableContainer_2x8-Qn::-webkit-scrollbar {
+    width: 0px;
+}
+
+.container_q6l9qz {
+    background: transparent !important;
+    border: 0px;
+}
+
+.inner_2x8-Qn {
+    padding: 0px;
+}
+
+.attachWrapper_7TM4SO {
+    padding: 0px !important;
+    align-content: center;
+    height: 36px;
+    padding-right: 8px !important;
+
+    .attachButton_7TM4SO {
+        background: color-mix(in srgb, var(--background-base-lowest), black 10%);
+        border-radius: 50% !important;
+        height: 36px;
+        width: 36px;
+        margin: 0px;
+    }
+}
+
+
+.placeholder_SHcSVi,
+.inner_2x8-Qn .markup_ku1OHH,
+.textArea_2x8-Qn {
+    padding: 3.5px 4px;
+    min-height: 36px;
+}
+
+.placeholder_SHcSVi {
+    padding-left: 8px;
+}
+
+.textArea_2x8-Qn {
+    background: color-mix(in srgb, var(--background-base-lowest), black 10%);
+    border-radius: 18px;
+}
+
+.buttons_2x8-Qn {
+    position: absolute;
+    right: 0px;
+    height: 36px;
+    max-height: 100%;
+    /* border-radius: 0px 18px 18px 0px; */
+    /* background: color-mix(in srgb, var(--background-base-lowest), black 10%); */
+    padding-right: 6px;
+
+    .button_2x8-Qn:not(.emojiButton_2x8-Qn, .button_hfM7yP[aria-controls="uid_5"]),
+    .channelAppLauncher_e6e74f {
+        display: none;
+    }
+}
+
+
+.inner_2x8-Qn .markup_ku1OHH {
+    margin-right: 118px;
+}
+
+.scrollableContainer_2x8-Qn {
+    min-height: 42.5px;
+    align-content: center;
+}
+
+.membersWrap_86es0b {
+    overflow: hidden;
+    top: -48px;
+    border: 0;
+    border-radius: 8px 8px 0px 0px;
+    padding-bottom: 48px;
+
+    .members_86es0b {
+        height: calc(100% + 48px);
+    }
+}
+
+.bar_t1P8Sn {
+    border: none !important;
+    /* width: 100%; */
+    border-radius: 4px;
+    justify-content: center;
+    box-shadow: none;
+    background-color: var(--neutral-47);
+
+    >* {
+        color: white !important;
+    }
+
+    &.mentionsBar_t1P8Sn {
+        background-color: var(--status-danger);
+    }
+}
+
+.containerPadding_t1P8Sn {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.name_XH4OpX {
+    font-family: var(--font-header);
+    font-weight: 800 !important;
+}
+
+
+
+.navList_58b0l2 {
+    background-color: var(--background-base-lower);
+    border-radius: 8px;
+
+    [id="emoji-picker-tab"] {
+        order: -1;
+    }
+
+    [id="sticker-picker-tab"] {
+        order: 0;
+    }
+
+    [id="gif-picker-tab"] {
+        order: 1;
+    }
+
+    .navButton_58b0l2 {
+        flex-grow: 1;
+        justify-items: center;
+        text-align: center;
+        margin: 0px;
+    }
+}
+
+.diversitySelector_eHzdRB,
+.inspector_1bDrGE {
+    display: none;
+}
+
+.categoryText_d2GpC2 {
+    height: 16px;
+    align-content: start;
+    justify-content: left;
+    text-align: left;
+    padding: 8px;
+    top: unset;
+    bottom: 0px;
+}
+
+.privateChannels_u88IQl::before {
+    content: "Direct Messages";
+    font-family: var(--font-header);
+    color: var(--text-primary);
+    font-weight: 800;
+    font-size: 16px;
+    min-height: 20px;
+    align-content: center;
+    padding: 14px 16px 4px;
+}
+
+
+.sidebarRegion_jnk11m {
+    width: 280px !important;
+    flex: none;
+    margin-top: var(--custom-app-top-bar-height, 32px);
+
+    &::before {
+        position: absolute;
+        content: "User Settings";
+        left: 0px;
+        color: var(--header-primary);
+        font-family: var(--font-header);
+        font-weight: 800;
+        z-index: 15;
+        padding: 8px 20px;
+        height: 48px;
+        width: 280px;
+        font-size: 16px;
+        background: var(--background-base-lowest);
+        box-sizing: border-box;
+        align-content: center;
+        box-shadow: var(--elevation-low);
+    }
+}
+
+.sidebarRegionScroller_jnk11m {
+    width: 280px !important;
+}
+
+/* fuck you devilbro */
+body #app-mount div.sidebarRegionScroller_jnk11m>nav.sidebar_jnk11m {
+    width: calc(100% + (var(--use-settingsicons) * (var(--settingsicons-size) + var(--settingsicons-gap)))) !important;
+}
+
+[data-tab-id="logout"] {
+    position: fixed;
+    left: 228px;
+    top: calc(8px + var(--custom-app-top-bar-height, 32px)) !important;
+    z-index: 200;
+    pointer-events: all;
+    box-sizing: border-box;
+    padding: 0px !important;
+    height: 32px;
+    width: 32px;
+    align-content: center;
+    justify-items: center;
+
+    .tabBarItemContainer_QdesSd {
+        display: none;
+    }
+
+    &::before {
+        background: color-mix(in srgb, var(--text-primary), transparent) !important;
+        margin: 0px !important;
+        position: absolute;
+        left: 6px;
+    }
+
+    &:hover {
+        background: color-mix(in srgb, var(--text-primary), transparent 90%) !important;
+    }
+
+    &::after {
+        display: none;
+    }
+
+}
+
+
+
+:root {
+    /* --font-primary: "Whitney"; */
+    --font-header: "Hero New";
+    --radius-sm: 4px;
+    --control-border-primary-default: transparent;
+}
+
+.layerContainer_VVADeK:has(.quickswitcher_a1DYes) {
+    width: var(--custom-guild-sidebar-width);
+
+    .backdrop__78332 {
+        opacity: 0.5;
+        width: calc(100%);
+        justify-self: end;
+
+    }
+
+    .outerContainer_dvN-MP {
+        padding: 0px;
+        justify-content: end;
+        align-items: end;
+        margin-bottom: calc(var(--custom-app-panels-height, 200px) + 81px);
+        width: var(--custom-guild-sidebar-width);
+        /* background: var(--background-base-lowest); */
+    }
+
+    .container_dvN-MP {
+        box-shadow: none;
+        border-radius: 8px 8px 0px 0px;
+        height: calc(100% - 81px - var(--custom-app-top-bar-height, 32px));
+        border: 0px;
+        background: var(--background-base-lower);
+    }
+
+    .scroller_a1DYes {
+        max-height: 100%;
+    }
+
+    .quickswitcher_a1DYes {
+        height: 100%;
+    }
+}
+
+.inviteToolbar_zrUwGA {
+    position: fixed;
+    left: calc(var(--custom-guild-sidebar-width) - 44px);
+    margin-bottom: 1px;
+}
+
+.contentColumn_jnk11m:not([id^="vencord"], [id^="vesktop"]) {
+    /* vencord tabs excluded because they are literally the only ones that break lmfao */
+    min-width: 0px !important;
+    width: 100%;
+    padding: 0px 20px;
+
+    >.settingsPage_f131e9 {
+        >div {
+            padding-top: calc(48px + var(--custom-app-top-bar-height, 32px));
+        }
+
+        >h3 {
+            font-size: 16px;
+            align-content: end;
+            /* text-align: center; */
+            width: calc(100vw - 280px);
+            position: fixed;
+            top: 0px;
+            color: var(--header-primary);
+            font-family: var(--font-header);
+            font-weight: 800;
+            z-index: 15;
+            padding: 16px 20px;
+            height: calc(48px + var(--custom-app-top-bar-height, 32px));
+            background: var(--background-base-lower);
+            box-shadow: var(--elevation-low);
+            left: 280px;
+
+            &::before {
+                top: 2px;
+            }
+        }
+    }
+
+    >div>h2[data-text-variant="heading-lg/semibold"],
+    >div>.sectionTitle__7bffb>h2,
+    >h2[data-text-variant="heading-lg/semibold"] {
+        font-size: 16px;
+        flex-wrap: wrap;
+        align-content: end;
+        /* text-align: center; */
+        width: calc(100vw - 280px);
+        position: fixed;
+        top: 0px;
+        color: var(--header-primary);
+        font-family: var(--font-header);
+        font-weight: 800;
+        z-index: 15;
+        padding: 16px 20px;
+        height: calc(48px + var(--custom-app-top-bar-height, 32px));
+        background: var(--background-base-lower);
+        box-shadow: var(--elevation-low);
+        left: 280px;
+    }
+
+    >div>.children__7bffb,
+    .tabBar_ZPv4kD,
+    .vc-settings-tab-bar,
+    .vc-special-card,
+    >div>.h5_b717a1 {
+        margin-top: calc(48px + var(--custom-app-top-bar-height, 32px)) !important;
+    }
+}
+
+.contentRegionScroller_jnk11m {
+    justify-content: center;
+}
+
+.systemBar_3zSH5d {
+    z-index: 200;
+}
+
+
+.radioBar_jqZBm0 {
+    grid-template-columns: 1fr auto !important;
+
+    .radioIndicatorGroup_jqZBm0 {
+        order: 1;
+
+        .radioIndicatorChecked_jqZBm0 {
+            .refreshIconStroke_jqZBm0 {
+                stroke: var(--brand-360);
+            }
+
+            .refreshIconFill_jqZBm0 {
+                display: none;
+            }
+
+            .refreshIcon_jqZBm0 {
+                fill: var(--brand-360);
+            }
+        }
+
+        .refreshIconStroke_jqZBm0 {
+            stroke-width: 4px;
+        }
+    }
+}
+
+.control__9d263,
+.control__0d850,
+div:has(>.container__3f21e) {
+    height: 24px;
+
+    .container__3f21e {
+        scale: 0.8;
+        height: 20px;
+        width: 40px;
+
+        .slider__3f21e {
+            top: -5px;
+            scale: 1.2;
+            background-color: inherit;
+            filter: brightness(1.75);
+            width: 22px;
+            height: 22px;
+            border-radius: 50%;
+
+            svg {
+                display: none;
+            }
+
+            rect {
+                display: none;
+
+            }
+        }
+    }
+}
+
+.contentColumn_jnk11m {
+    margin-bottom: 64px;
+}
+
+.scroller_EwKtHG {
+    height: 100%;
+    overflow: hidden !important;
+
+    .listHeight_EwKtHG {
+        display: none;
+    }
+}
+
+.listItems_EwKtHG {
+    inset: 0px !important;
+    flex: 1;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden !important;
+    --custom-base-tile-border-radius: 0px;
+
+    .row_xFRALB {
+        flex: 1;
+        height: 100%;
+    }
+
+    .tile_xFRALB {
+        margin: 0px;
+        width: 100% !important;
+        height: 100% !important;
+
+        .tileSizer_xFRALB {
+            width: 100% !important;
+            height: 100% !important;
+            flex: 1;
+            aspect-ratio: unset;
+        }
+    }
+}
+
+
+.wrapper_JJ-hgR:not(.selected_JJ-hgR) .icon_JJ-hgR,
+.folderGroupBackground_RTMSuZ,
+.wrapper_JJ-hgR:not(.selected_JJ-hgR) .childWrapper_JJ-hgR,
+.circleIconButton_g8YUxD:not(.selected_g8YUxD) {
+    border-radius: 40px;
+}
+
+.menu_M3qk4j {
+    .separator_M3qk4j {
+        display: none;
+    }
+
+    .item_M3qk4j>.iconContainer_M3qk4j:not(:has(> .caret_M3qk4j)) {
+        order: -1;
+        margin-left: 0px;
+        margin-right: 16px;
+    }
+
+    .item_M3qk4j:has(> .iconContainer_M3qk4j> .caret_M3qk4j) {
+        order: -1;
+        /* margin-left: 36px; */
+        /* margin-right: 16px; */
+    }
+}
+
+.customItem_M3qk4j>.button_Qi4I4L {
+    border-radius: 50%;
+    background-color: rgba(0, 0, 0, 0.125);
+}
+
+.searchBar_u88IQl>.button_9OQtot {
+    justify-content: start;
+    background: var(--input-background);
+
+    .contents_9OQtot {
+        margin: 0;
+        opacity: 0.5;
+    }
+}
+
+.button_9OQtot {
+    border-radius: 4px;
+}
+
+.critical-secondary_F7qvhY {
+    color: var(--red-360);
+    border-color: currentColor;
+    background: transparent;
+}
+
+
+
+.contentContainer_cKeB2a {
+    position: relative;
+    left: 0px;
+}
+
+.titleWrapper_ybUK7Z>h1 {
+    font-family: var(--font-header);
+    font-weight: 700;
+    margin-top: 2px;
+}
+
+
+.unreadMentionsBar_5dqHTG {
+    font-family: var(--font-header);
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.info__2debe::after {
+    width: 100%;
+    display: block;
+    border-top: 1px solid var(--border-subtle);
+    padding-top: 8px;
+    margin-top: 8px;
+    content: "Kotten \A Version 1 \A Made by Blade0 \A ✨enjoy✨";
+    text-transform: none;
+    font-family: var(--font-primary);
+    font-size: 13px;
+    line-height: 1.4;
+    font-weight: 400;
+    color: var(--text-muted);
+    white-space: pre;
+}
+
+/* no custom vars (yet) */

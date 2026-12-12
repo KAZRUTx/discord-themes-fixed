@@ -747,5 +747,21 @@
      "preview": "themes/56cord/preview.jpg",
      "notes": "",
      "license": "MIT"
+  },
+
+  {
+    "id": "kotten",
+    "name": "Kotten",
+    "author": "Blade0",
+    "authorLink": "https://github.com/Blade04208",
+    "description": "Pre-2022 Discord Mobile App Theme.",
+    "status": "fixed",
+    "fixedOn": "2026-12-12",
+    "fixedBy": "KAZRUTx",
+    "file": "themes/kotten/kotten.theme.css",
+    "preview": "themes/kotten/preview.jpg",
+    "notes": "",
+    "license": ""
   }
+
 ]
