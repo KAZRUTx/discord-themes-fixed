@@ -1135,9 +1135,18 @@ button[aria-label="User Settings"] .lottieIcon_69Onuk svg path {
 
 /* ---------------------------- Settings ---------------------------- */
 
-.sidebarRegion_jnk11m,
-.contentRegion_jnk11m {
-    background-color: var(--overlay) !important;
+/*FDT FIX for user settings color*/
+.modal__F9ieB.theme-dark.theme-dark,
+.modal__F9ieB.theme-midnight.theme-midnight,
+.modal__F9ieB.theme-darker.theme-darker,
+.modal__F9ieB .theme-dark.theme-dark,
+.modal__F9ieB .theme-midnight.theme-midnight,
+.modal__F9ieB .theme-darker.theme-darker {
+    --background-base-lowest: var(--base);
+    --background-base-lower: var(--overlay);
+    --background-base-low: var(--overlay);
+    --background-surface-high: var(--surface);
+    --background-surface-higher: var(--highlightLow);
 }
 
 .accountProfileCard_a9178b {
